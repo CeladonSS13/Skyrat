@@ -671,6 +671,7 @@
 #include "code\__HELPERS\~z_celadon_helpers\cryojoin.dm"
 #include "code\__HELPERS\~z_celadon_helpers\is_helpers.dm"
 #include "code\__HELPERS\~z_celadon_helpers\job_helper.dm"
+#include "code\__HELPERS\~z_celadon_helpers\localize.dm"
 #include "code\__HELPERS\~z_celadon_helpers\pronouns.dm"
 #include "code\__HELPERS\~z_celadon_helpers\text.dm"
 #include "code\_globalvars\_regexes.dm"
