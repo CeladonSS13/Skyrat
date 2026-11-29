@@ -526,6 +526,7 @@
 #include "code\__DEFINES\~z_celadon_defines\atom_hud.dm"
 #include "code\__DEFINES\~z_celadon_defines\cargo.dm"
 #include "code\__DEFINES\~z_celadon_defines\colors.dm"
+#include "code\__DEFINES\~z_celadon_defines\config.dm"
 #include "code\__DEFINES\~z_celadon_defines\economy.dm"
 #include "code\__DEFINES\~z_celadon_defines\exosuit_fab.dm"
 #include "code\__DEFINES\~z_celadon_defines\factions.dm"
