@@ -316,7 +316,7 @@
 /datum/aas_config_entry/brig_cell_release_announcement
 	name = "Security Alert: Cell Timer Expired"
 	announcement_lines_map = list(
-		"Message" = "Таймер для %CELL истек. Освобождение заключенного.",
+		"Message" = "Timer for %CELL has expired. Releasing prisoner.",
 	)
 	vars_and_tooltips_map = list(
 		"CELL" = "will be replaced with the cell name.",

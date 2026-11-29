@@ -30,7 +30,6 @@ MAPPING_DIRECTIONAL_HELPERS(/obj/machinery/defibrillator_mount/loaded, 28) // Ce
 /obj/machinery/defibrillator_mount/loaded/Initialize(mapload) //loaded subtype for mapping use
 	. = ..()
 	defib = new/obj/item/defibrillator/loaded(src)
-	update_appearance() // Celadon ADDITION, could be modular but i believe it's TG bugfix for defib overlays
 
 /obj/machinery/defibrillator_mount/Destroy()
 	QDEL_NULL(defib)

@@ -43,10 +43,3 @@ GLOBAL_LIST_INIT(wizard_second, world.file2list(convert_to_localized_path("wizar
 
 //loaded on startup because of "
 //would include in rsc if ' was used
-
-// Works for those that placed in names folder
-/proc/convert_to_localized_path(file_endname)
-	var/localized_file_path = "strings/names/localized_to_rus/" + file_endname
-	if (fexists(localized_file_path))
-		return localized_file_path
-	return "strings/names/" + file_endname

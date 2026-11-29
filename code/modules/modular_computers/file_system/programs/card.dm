@@ -25,10 +25,6 @@
 	var/list/job_templates = list()
 	/// Which departments this program has access to. See region defines.
 	var/target_dept
-	/// if used by someone with centcom living access	// Celadon ADD START
-	var/centcom_basic = FALSE
-	/// if used by someone with full centcom access
-	var/centcom_full = FALSE							// Celadon ADD END
 
 /datum/computer_file/program/card_mod/on_install(datum/computer_file/source, obj/item/modular_computer/computer_installing, mob/user)
 	. = ..()
@@ -315,7 +311,6 @@
 
 	var/list/regions = list()
 	var/list/tgui_region_data = SSid_access.all_region_access_tgui
-
 	if(is_centcom)
 		//regions += tgui_region_data[REGION_CENTCOM] //Celadon Disable
 		if(centcom_full)
