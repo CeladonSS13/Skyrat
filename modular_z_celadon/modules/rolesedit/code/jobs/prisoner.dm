@@ -84,6 +84,7 @@
 
 /datum/job/prisoner
 	disable_all_loadout = TRUE
+	total_positions = 3
 
 /datum/outfit/job/prisoner
 	ears = /obj/item/radio/headset/prison

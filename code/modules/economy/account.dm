@@ -43,7 +43,6 @@
 	var/list/redeemed_coupons
 	/// How many paychecks to skip when payday is called.
 	var/paydays_to_skip = 0
-	var/paycheck_desc = "Nanotrasen: Salary" // Celadon ADDITION, desk while giving paycheck
 
 /datum/bank_account/New(newname, job, modifier = 1, player_account = TRUE)
 	account_holder = newname
@@ -190,7 +189,7 @@
 		var/reason_from = "Transfer: To [account_holder]"
 
 		if(IS_DEPARTMENTAL_ACCOUNT(from))
-			reason_to = "[paycheck_desc]" // celadon edit, original *reason_to = "Nanotrasen: Salary"*
+			reason_to = "[paycheck_desc]" // CELADON EDIT, original *reason_to = "Nanotrasen: Salary"*
 			reason_from = ""
 
 		if(transfer_reason)
@@ -227,7 +226,7 @@
 
 	var/money_to_transfer = round(account_job.paycheck * payday_modifier * amount_of_paychecks)
 	if(amount_of_paychecks == 1)
-		money_to_transfer = clamp(money_to_transfer, 0, PAYCHECK_LIMIT) //We want to limit single, passive paychecks to regular crew income. //celadon edit, original- PAYCHECK_CREW
+		money_to_transfer = clamp(money_to_transfer, 0, PAYCHECK_LIMIT) //We want to limit single, passive paychecks to regular crew income. // CELADON EDIT, original- PAYCHECK_CREW
 	if(free)
 		adjust_money(money_to_transfer, "Nanotrasen: Shift Payment")
 		SSblackbox.record_feedback("amount", "free_income", money_to_transfer)

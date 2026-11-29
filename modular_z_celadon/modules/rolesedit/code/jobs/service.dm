@@ -3,6 +3,14 @@
 /datum/job/head_of_personnel
 	antagonist_restricted = FALSE
 
+//cook
+
+/datum/outfit/job/cook/pre_equip(mob/living/carbon/human/H, visuals_only = FALSE)
+	..()
+
+	if(check_holidays(APRIL_FOOLS))
+		uniform = /obj/item/clothing/under/artisan
+
 
 //clown
 /datum/job/clown
