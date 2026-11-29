@@ -24,3 +24,11 @@
 	announcement_lines_map = list(
 		"Message" = "Размещен новый заказ отдела %DEPARTMENT"
 	)
+
+/datum/aas_config_entry/weather
+	announcement_lines_map = list(
+		"Clear" = "Погода в норме, предупреждений о погодных условиях нет.",
+		"Incoming" = "Приближается погодный фронт, начинайте искать укрытие.",
+		"Imminent or Active" = "Штормовое предупреждение! Немедленно найдите укрытие!",
+		"Safe" = "Текущий погодный фронт безопасен для выхода.",
+	)
