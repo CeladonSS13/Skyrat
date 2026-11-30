@@ -83,7 +83,6 @@
 //prisoner outfit/job override
 
 /datum/job/prisoner
-	loadout = FALSE
 	total_positions = 3
 
 /datum/outfit/job/prisoner
