@@ -21,10 +21,6 @@
 		id_card.registered_account = offstation_bank_account
 	return
 
-//job code
-/datum/job
-	var/disable_all_loadout = FALSE
-
 //airlocks
 /obj/item/electronics/airlock/special
 	var/regions_access_list = REGION_AREA_STATION

@@ -51,3 +51,7 @@
 
 /obj/machinery/computer/order_console/bitrunning
 	announcement_line = "Битран заказал оборудование, которое прибудет на грузовом шаттле! Пожалуйста, убедитесь, что оно доставлено им как можно скорее!"
+
+/datum/aas_config_entry/bitrunning_ghost_mark
+	announcement_lines_map = list(
+		"Message" = "У вас есть новое сообщение: от %NAME: %MESSAGE")

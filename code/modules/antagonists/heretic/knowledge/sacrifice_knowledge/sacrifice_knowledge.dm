@@ -130,12 +130,10 @@
 			continue
 		if(possible_target.current.stat == DEAD)
 			continue
-		// Celadon REMOVAL START
-		// // NOVA EDIT ADDITION BEGIN - Antag opt-in (Only security and command can be targetted)
-		// if (!CONFIG_GET(flag/disable_antag_opt_in_preferences) && !possible_target.assigned_role?.heretic_sac_target)
-		// 	continue
-		// // NOVA EDIT ADDITION END
-		// Celadon REMOVAL END
+		// NOVA EDIT ADDITION BEGIN - Antag opt-in (Only security and command can be targetted)
+		if (!CONFIG_GET(flag/disable_antag_opt_in_preferences) && !possible_target.assigned_role?.heretic_sac_target)
+			continue
+		// NOVA EDIT ADDITION END
 
 		valid_targets += possible_target
 
