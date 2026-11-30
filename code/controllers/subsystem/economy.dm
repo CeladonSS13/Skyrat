@@ -79,8 +79,10 @@ SUBSYSTEM_DEF(economy)
 	if(time2text(world.timeofday, "DDD") == SUNDAY)
 		mail_blocked = TRUE
 	for(var/dep_id in department_accounts)
-//		if(dep_id == ACCOUNT_CAR) //cargo starts with NOTHING	//CELADON REMOVE START
-//			new /datum/bank_account/department(dep_id, 0, player_account = FALSE)	//CELADON REMOVE END
+//CELADON REMOVE START
+//		if(dep_id == ACCOUNT_CAR) //cargo starts with NOTHING
+//			new /datum/bank_account/department(dep_id, 0, player_account = FALSE)
+//CELADON REMOVE END
 		if(dep_id == ACCOUNT_NTS) //station budget starts with 5000 cr, CELADON ADD START
 			new /datum/bank_account/department(dep_id, 5000, player_account = FALSE)	//CELADON ADD END
 			continue

@@ -1,3 +1,7 @@
+//bank account
+/datum/bank_account
+	var/paycheck_desc = "Nanotrasen: Salary"
+
 //outfit code
 /datum/outfit
 	var/role_job = /datum/job/ghost_role
