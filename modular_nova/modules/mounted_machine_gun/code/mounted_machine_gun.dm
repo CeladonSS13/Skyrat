@@ -128,14 +128,14 @@
 		return TRUE
 	used_wrench.play_tool_sound(user)
 	balloon_alert_to_viewers("undeploying...")
-	if(!do_after(user, undeploy_time))
-		return TRUE
-	var/obj/undeployed_object = new undeployed_type(src)
-	//Keeps the health the same even if you redeploy the gun
-	undeployed_object.modify_max_integrity(max_integrity)
-	if(!user.put_in_hands(undeployed_object))
-		undeployed_object.forceMove(loc)
-	qdel(src)
+	if(do_after(user, undeploy_time))
+		if(!QDELETED(src))
+			var/obj/undeployed_object = new undeployed_type(src)
+			if(!user.put_in_hands(undeployed_object))
+				undeployed_object.forceMove(loc)
+			qdel(src)
+		return ITEM_INTERACT_SUCCESS
+
 
 //BUCKLE HOOKS
 /obj/machinery/mounted_machine_gun/unbuckle_mob(mob/living/buckled_mob, force = FALSE, can_fall = TRUE)
