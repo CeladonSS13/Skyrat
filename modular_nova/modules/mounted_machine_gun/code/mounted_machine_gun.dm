@@ -128,7 +128,7 @@
 		return TRUE
 	used_wrench.play_tool_sound(user)
 	balloon_alert_to_viewers("undeploying...")
-	if(do_after(user, undeploy_time))
+	if(do_after(user, undeploy_time, src))
 		if(!QDELETED(src))
 			var/obj/undeployed_object = new undeployed_type(src)
 			if(!user.put_in_hands(undeployed_object))
