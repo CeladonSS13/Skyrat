@@ -24,3 +24,8 @@
 	announcement_lines_map = list(
 		"Message" = "Размещен новый заказ отдела %DEPARTMENT"
 	)
+
+/datum/aas_config_entry/bitrunning_ghost_mark
+	announcement_lines_map = list(
+		"Message" = "У вас есть новое сообщение: от %NAME: %MESSAGE")
+

@@ -83,7 +83,7 @@
 //prisoner outfit/job override
 
 /datum/job/prisoner
-	disable_all_loadout = TRUE
+	loadout = FALSE
 
 /datum/outfit/job/prisoner
 	ears = /obj/item/radio/headset/prison
