@@ -5,9 +5,10 @@
 	. = ..()
 	if(CONFIG_GET(flag/infinite_access_slots) && wildcard_expanded)
 		wildcard_slots = wildcard_expanded
-		wildcard_expanded = TRUE	//set up true if changed
+		wildcard_expanded = TRUE	//cleans after init if true
 	else
 		wildcard_expanded = FALSE	//set up false if not
+
 
 /obj/item/card/id/advanced		//not ideal, because this is basic card
 	wildcard_expanded = WILDCARD_LIMIT_BASIC_EXPANDED
