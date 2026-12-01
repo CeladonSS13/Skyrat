@@ -59,7 +59,9 @@
 		/obj/item/ammo_box/magazine/recharge/plasma_battery,
 		/obj/item/gun/energy/recharge/kinetic_accelerator/variant/glock,
 		// NOVA EDIT END
-		/obj/item/gun/energy/e_gun/advtaser, // Celadon ADDITION
+		// Celadon ADD START
+		/obj/item/gun/energy/e_gun/advtaser,
+		// Celadon ADD END
 	)
 
 	return ..()
@@ -96,12 +98,9 @@
 		// though realistically someone could consider just hand-adding every pistol magazine. including the nova-specific ones.
 		// additional functionality changes in modular_nova\modules\sec_haul\code\security_clothing\sec_clothing_overrides.dm
 		// NOVA EDIT ADDITION END
-		// NOVA EDIT ADDITION START
-		/obj/item/ammo_box/magazine,
-		/obj/item/food/grown/banana,
-		/obj/item/gun/energy/recharge/kinetic_accelerator/variant/glock,
-		// NOVA EDIT ADDITION END
-		/obj/item/gun/energy/e_gun/advtaser, // Celadon ADDITION
+		// Celadon ADD START
+		/obj/item/gun/energy/e_gun/advtaser,
+		// Celadon ADD END
 	)
 
 	return ..()
@@ -129,7 +128,9 @@
 		/obj/item/gun/energy/laser/captain,
 		/obj/item/gun/energy/laser/pistol,
 		/obj/item/gun/energy/e_gun/hos,
-		/obj/item/gun/energy/e_gun/advtaser, // Celadon ADDITION
+		// Celadon ADD START
+		/obj/item/gun/energy/e_gun/advtaser,
+		// Celadon ADD END
 	)
 
 	return ..()

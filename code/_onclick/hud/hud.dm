@@ -18,7 +18,16 @@ GLOBAL_LIST_INIT(available_ui_styles, list(
 ))
 
 //NOVA EDIT - ADDITION - ERP ICONS FIX
-// Celadon EDIT REMOVE ERP STYLES START, END
+
+GLOBAL_LIST_INIT(available_erp_ui_styles, list(
+	"Midnight" = 'modular_nova/modules/modular_items/lewd_items/icons/obj/lewd_items/inventory_icons/midnight.dmi',
+	"Retro" = 'modular_nova/modules/modular_items/lewd_items/icons/obj/lewd_items/inventory_icons/retro.dmi',
+	"Plasmafire" = 'modular_nova/modules/modular_items/lewd_items/icons/obj/lewd_items/inventory_icons/plasmafire.dmi',
+	"Slimecore" = 'modular_nova/modules/modular_items/lewd_items/icons/obj/lewd_items/inventory_icons/slimecore.dmi',
+	"Operative" = 'modular_nova/modules/modular_items/lewd_items/icons/obj/lewd_items/inventory_icons/operative.dmi',
+	"Clockwork" = 'modular_nova/modules/modular_items/lewd_items/icons/obj/lewd_items/inventory_icons/clockwork.dmi',
+	"Glass" = 'modular_nova/modules/modular_items/lewd_items/icons/obj/lewd_items/inventory_icons/glass.dmi'
+))
 
 //NOVA EDIT - ADDITION - ERP ICONS FIX - END
 
@@ -26,7 +35,9 @@ GLOBAL_LIST_INIT(available_ui_styles, list(
 	return GLOB.available_ui_styles[ui_style] || GLOB.available_ui_styles[GLOB.available_ui_styles[1]]
 
 //NOVA EDIT - ADDITION - ERP ICONS FIX
-// Celadon EDIT REMOVE ERP STYLES START, END
+
+/proc/erp_ui_style2icon(ui_style)
+	return GLOB.available_erp_ui_styles[ui_style] || GLOB.available_erp_ui_styles[GLOB.available_erp_ui_styles[1]]
 
 //NOVA EDIT - ADDITION - ERP ICONS FIX - END
 
@@ -80,7 +91,7 @@ GLOBAL_LIST_INIT(available_ui_styles, list(
 
 	/// Subtypes can override this to force a specific UI style
 	var/ui_style = null
-	// CELADON REMOVAL var/erp_ui_style = null //NOVA EDIT - ADDITION - ERP ICONS FIX
+	var/erp_ui_style = null //NOVA EDIT - ADDITION - ERP ICONS FIX
 	/// Assoc list of all screen objects we hold by their key
 	var/list/atom/movable/screen/screen_objects = list()
 	/// List of screen objects by their screen group
@@ -100,17 +111,13 @@ GLOBAL_LIST_INIT(available_ui_styles, list(
 	/// and avoid needing to make changes to all idk 300 consumers if we want to change the appearance
 	var/list/asset_refs_for_reuse = list()
 
-	/// The BYOND version of the client that was last logged into this mob.
-	/// Currently used to rebuild all plane master groups when going between 515<->516.
-	var/last_byond_version
-
 /datum/hud/New(mob/owner)
 	mymob = owner
 
 	if (!ui_style)
 		// will fall back to the default if any of these are null
 		ui_style = ui_style2icon(owner.client?.prefs?.read_preference(/datum/preference/choiced/ui_style))
-		// CELADON REMOVAL erp_ui_style = erp_ui_style2icon(owner.client?.prefs?.read_preference(/datum/preference/choiced/ui_style)) //NOVA EDIT - ADDITION - ERP ICONS FIX
+		erp_ui_style = erp_ui_style2icon(owner.client?.prefs?.read_preference(/datum/preference/choiced/ui_style)) //NOVA EDIT - ADDITION - ERP ICONS FIX
 
 	add_screen_object(/atom/movable/screen/button_palette, HUD_MOB_TOGGLE_PALETTE)
 	add_screen_object(/atom/movable/screen/palette_scroll/down, HUD_MOB_PALETTE_DOWN)

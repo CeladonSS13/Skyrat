@@ -8,6 +8,7 @@ on:
 jobs:
   update-dmapi:
     runs-on: ubuntu-24.04
+    environment: pull_request
     name: Update the TGS DMAPI
     permissions:
       contents: write

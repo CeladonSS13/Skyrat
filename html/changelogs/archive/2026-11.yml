@@ -20,3 +20,27 @@
   dexter050627:
   - rscadd: Now you able to collect stacks of ammunition for .357, .38, 7.62x38, Peashooter,
       9mm and 10mm.
+2026-11-12:
+  Arceniu:
+  - code_imp: returned emote panel
+  - code_imp: reverted nif examine text
+2026-11-18:
+  Arceniu:
+  - server: changed modular_celadon folder to modular_z_celadon folder
+2026-11-21:
+  Arceniu:
+  - bugfix: Fixed techchapel suit for chaplain
+  - code_imp: Changed AAS max Length from 168 to 190
+  - rscdel: Deleted shoulder holsters
+2026-11-22:
+  Arceniu:
+  - config: gun safety can now be enabled or disabled in config
+  - rscadd: Returned gun safeties, they are now basically off, but can be turned on
+  - rscdel: Removed old tts code
+2026-11-25:
+  Arceniu:
+  - balance: reverted taser change
+  - balance: reverted basic mob slowdown decrease
+2026-11-27:
+  Arceniu:
+  - bugfix: fixed a error with not properly disabled loadout items

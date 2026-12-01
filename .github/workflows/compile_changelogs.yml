@@ -8,6 +8,7 @@ jobs:
   compile:
     name: "Compile changelogs"
     runs-on: ubuntu-24.04
+    environment: pull_request
     permissions:
       contents: write
     steps:
