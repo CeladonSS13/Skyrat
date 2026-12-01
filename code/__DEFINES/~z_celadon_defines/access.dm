@@ -154,7 +154,7 @@
 // temporary expanded card, basically can hold all station access without really gold limit
 #define  WILDCARD_LIMIT_BASIC_EXPANDED list( \
 	WILDCARD_NAME_COMMON = list(limit = -1, usage = list()), \
-	WILDCARD_NAME_COMMAND = list(limit = 15, usage = list()), \
+	WILDCARD_NAME_COMMAND = list(limit = 16, usage = list()), \
 	WILDCARD_NAME_PRV_COMMAND = list(limit = 8, usage = list()), \
 	WILDCARD_NAME_CAPTAIN = list(limit = 1, usage = list()) \
 )
