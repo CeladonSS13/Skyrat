@@ -16,14 +16,12 @@ export type ExaminePanelData = {
   flavor_text_nsfw: string;
   ooc_notes_nsfw: string;
   // Antaggery
-  // Celadon REMOVAL START
-  // ideal_antag_optin_status: string;
-  // current_antag_optin_status: string;
-  // opt_in_colors: {
-  //   optin: string;
-  //   color: string;
-  // };
-  // Celadon REMOVAL END
+  ideal_antag_optin_status: string;
+  current_antag_optin_status: string;
+  opt_in_colors: {
+    optin: string;
+    color: string;
+  };
   // Misc
   nova_star_status: boolean;
 };
