@@ -1,1 +1,1 @@
-#define SEC_DEPT_SERVICE "Service" // Celadon ADDITION
+#define SEC_DEPT_SERVICE "Service"
