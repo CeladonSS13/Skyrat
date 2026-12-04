@@ -1,4 +1,0 @@
-author: "Arceniu"
-delete-after: True
-changes:
-  - server: "reverted rust to upstream\n- [x] Проверено на локалке"
