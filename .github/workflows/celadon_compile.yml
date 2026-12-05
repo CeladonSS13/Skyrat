@@ -1,17 +1,18 @@
 name: Celadon Compile
 on:
-  - pull_request_target
+  - pull_request
 
 permissions:
-  contents: write
+  contents: read
+  actions: write
 
 jobs:
   compile:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v5
       with: # to make it work on pull requests
         ref: ${{github.event.pull_request.head.ref}}
         repository: ${{github.event.pull_request.head.repo.full_name}}
@@ -46,20 +47,9 @@ jobs:
       run: tools/ci/install_byond.sh STABLE
     - name: Setup part 6 (Install Dreamluau)
       run: tools/ci/install_dreamluau.sh
-    - name: Cache RUST_REMOTE folder
-      uses: actions/cache@v4
-      with:
-        path: RUST_REMOTE # folder to cache
-        key: rust_remote_repo_celadon # key for the cache
-        restore-keys: |
-          rust_remote_repo_celadon
-    - name: Setup part 7 (Rust Cache)
-      uses: Swatinem/rust-cache@v2.8.0
-      with:
-        workspaces: |
-          RUST_REMOTE
-          RUST
-        cache-all-crates: true
+    - name: Setup part 7 (Install rust-g)
+      run: |
+        bash tools/ci/install_rust_g.sh
     - name: Setup part 8 (Give Linters A Go)
       id: linter-setup
       run: ":"
