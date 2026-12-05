@@ -1,3 +1,8 @@
+
+/datum/job/proc/announce_centcom(mob/living/carbon/human/human, channels)
+	if(human)
+		SSticker.OnRoundstart(CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(_addtimer), CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(aas_config_announce), /datum/aas_config_entry/newcentcom, list("PERSON" = human.real_name, "RANK" = human.job), null, channels, null, TRUE), 1))
+
 //debug radiokey
 /obj/item/encryptionkey/debug
 	name = "unknown radio encryption key"

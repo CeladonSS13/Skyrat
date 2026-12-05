@@ -2,13 +2,16 @@
 	var/wildcard_expanded = null //basically cards doesn't have expanded version due to upstreams and possible issues with new added cards
 
 /obj/item/card/id/Initialize(mapload)
-	..()
+	. = ..()
 	if(CONFIG_GET(flag/infinite_access_slots) && wildcard_expanded)
 		wildcard_slots = wildcard_expanded
-	wildcard_expanded = null	//cleans after init
+		wildcard_expanded = TRUE	//cleans after init if true
+	else
+		wildcard_expanded = FALSE	//set up false if not
+
 
 /obj/item/card/id/advanced		//not ideal, because this is basic card
-	wildcard_expanded = WILDCARD_LIMIT_GOLD
+	wildcard_expanded = WILDCARD_LIMIT_BASIC_EXPANDED
 
 /obj/item/card/id/advanced/prisoner
 	wildcard_expanded = null
