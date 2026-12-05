@@ -170,7 +170,7 @@ have ways of interacting with a specific mob and control it.
 	for(var/obj/item/item in living_pawn.held_items) // If we've got some garbage in out hands that's going to stop us from effectively attacking, we should get rid of it.
 		if(item.force < 2)
 			living_pawn.dropItemToGround(item)
-	// Celadon ADDITION START
+	// Celadon ADDITION sSTART
 	var/obj/item/item_at_back = living_pawn.get_item_by_slot(ITEM_SLOT_BACK)
 	if (item_at_back)
 		nearby_items += item_at_back
