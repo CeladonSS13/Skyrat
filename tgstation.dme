@@ -10155,6 +10155,7 @@
 #include "modular_z_celadon\modules\votes_stuff\restart_vote.dm"
 #include "modular_z_celadon\modules\votes_stuff\transfer_vote.dm"
 #include "modular_z_celadon\modules\votes_stuff\vote.dm"
+#include "modular_celadon\modules\weapons_addon\code\phase_shift\phase_shift.dm"
 #include "modular_z_celadon\modules\weapons_addon\code\ammo_stack.dm"
 #include "modular_z_celadon\modules\weapons_addon\code\energy1911.dm"
 #include "modular_z_celadon\modules\weapons_addon\code\qmgun.dm"
