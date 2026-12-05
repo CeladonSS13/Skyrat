@@ -182,7 +182,6 @@
 	if(CONFIG_GET(flag/disable_tutorials))
 		return
 	// Celadon EDIT END
-
 	var/datum/tutorial/tutorial = new tutorial_type(user)
 	if (!tutorial.should_perform(user))
 		qdel(tutorial)

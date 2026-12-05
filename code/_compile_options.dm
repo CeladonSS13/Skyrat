@@ -145,8 +145,7 @@
 #endif
 
 #ifndef PRELOAD_RSC //set to:
-//#define PRELOAD_RSC 0 // 0 to allow using external resources or on-demand behaviour; //Celadon EDIT CHANGE
-#define PRELOAD_RSC 1 // Celadon SKYRAT EVENT ADDITION, ORIGINAL ABOVE
+#define PRELOAD_RSC 1 // 0 to allow using external resources or on-demand behaviour;
 #endif // 1 to use the default behaviour;
 								// 2 for preloading absolutely everything;
 

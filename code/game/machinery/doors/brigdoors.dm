@@ -263,7 +263,7 @@
 				return FALSE // Celadon ADDITION
 			user.investigate_log("has stopped [id]'s timer of [time_left(seconds = TRUE)] seconds", INVESTIGATE_RECORDS)
 			user.log_message("has stopped [id]'s timer of [time_left(seconds = TRUE)] seconds", LOG_ATTACK)
-			 // Celadon ADDITION START
+			// Celadon ADDITION START
 			aas_config_announce(/datum/aas_config_entry/brig_cell_release_forced_announcement,
 				list("CELL" = name, "RELEASER" = isobserver(usr) ? "Central Command" : user.name),
 				src, list(broadcast_channel))
@@ -316,7 +316,7 @@
 /datum/aas_config_entry/brig_cell_release_announcement
 	name = "Security Alert: Cell Timer Expired"
 	announcement_lines_map = list(
-		"Message" = "Таймер для %CELL истек. Освобождение заключенного.",
+		"Message" = "Timer for %CELL has expired. Releasing prisoner.",
 	)
 	vars_and_tooltips_map = list(
 		"CELL" = "will be replaced with the cell name.",

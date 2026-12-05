@@ -49,11 +49,9 @@ export function ExaminePanel(props) {
     custom_species_lore,
     headshot,
     nova_star_status,
-    // Celadon REMOVAL START
-    // ideal_antag_optin_status,
-    // current_antag_optin_status,
-    // opt_in_colors,
-    // Celadon REMOVAL END
+    ideal_antag_optin_status,
+    current_antag_optin_status,
+    opt_in_colors,
   } = data;
   const [oocNotesIndex, setOocNotesIndex] = useState('SFW');
   const [flavorTextIndex, setFlavorTextIndex] = useState('SFW');
@@ -177,9 +175,6 @@ export function ExaminePanel(props) {
                           </span>
                         </Stack.Item>
                       )}
-                      {/* Celadon EDIT START */}
-                      {(<Stack.Item>
-                      {/*
                       {oocNotesIndex === 'SFW' && (
                         <Stack.Item>
                           {ideal_antag_optin_status && (
@@ -207,8 +202,6 @@ export function ExaminePanel(props) {
                               {'\n\n'}
                             </Stack.Item>
                           )}
-                        */}
-                        {/* Celadon EDIT END */}
                           {formatURLs(ooc_notes)}
                         </Stack.Item>
                       )}

@@ -50,7 +50,6 @@
 	var/exp_requirements = 0
 	/// Experience required to play this job, if the config is enabled, and `exp_required_type_department` is not enabled with the proper config.
 	var/exp_required_type = ""
-	var/exp_required_half_head = FALSE //Workaround for jobs like warden that reqire half of the head time
 	/// Department experience required to play this job, if the config is enabled.
 	var/exp_required_type_department = ""
 	/// Experience type granted by playing in this job.
@@ -250,12 +249,6 @@
 		//timer because these should come after the captain announcement
 		SSticker.OnRoundstart(CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(_addtimer), CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(aas_config_announce), /datum/aas_config_entry/newhead, list("PERSON" = human.real_name, "RANK" = human.job), null, channels, null, TRUE), 1)) // NOVA EDIT CHANGE - Alternative job titles, change human.job to job_title - Original: SSticker.OnRoundstart(CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(_addtimer), CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(aas_config_announce), /datum/aas_config_entry/newhead, list("PERSON" = human.real_name, "RANK" = human.job), null, channels, null, TRUE), 1))
 
-//Celadon ADD START
-/datum/job/proc/announce_centcom(mob/living/carbon/human/human, channels)
-	if(human)
-		SSticker.OnRoundstart(CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(_addtimer), CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(aas_config_announce), /datum/aas_config_entry/newcentcom, list("PERSON" = human.real_name, "RANK" = human.job), null, channels, null, TRUE), 1))
-//Celadon ADD END
-
 //If the configuration option is set to require players to be logged as old enough to play certain jobs, then this proc checks that they are, otherwise it just returns 1
 /datum/job/proc/player_old_enough(client/player)
 	if(!player || !available_in_days(player))
@@ -341,17 +334,15 @@
 		info += span_boldnotice("As this station was initially staffed with a \
 			[CONFIG_GET(flag/jobs_have_minimal_access) ? "full crew, only your job's necessities" : "skeleton crew, additional access may"] \
 			have been added to your ID card.")
-	// Celadon REMOVAL START
 	//NOVA EDIT ADDITION BEGIN - ANTAG OPT IN
-	// if (!CONFIG_GET(flag/disable_antag_opt_in_preferences))
-	// 	if (isnum(minimum_opt_in_level) && minimum_opt_in_level > OPT_IN_NOT_TARGET)
-	// 		info += span_bolddanger("This job forces a minimum opt-in setting of [GLOB.antag_opt_in_strings["[minimum_opt_in_level]"]].")
-	// 	if (heretic_sac_target)
-	// 		info += span_bolddanger("This job can be sacrificed by heretics.")
-	// 	if (contractable)
-	// 		info += span_bolddanger("This job can be targeted by contractors.")
-	// //NOVA EDIT ADDITION END
-	// Celadon REMOVAL END
+	if (!CONFIG_GET(flag/disable_antag_opt_in_preferences))
+		if (isnum(minimum_opt_in_level) && minimum_opt_in_level > OPT_IN_NOT_TARGET)
+			info += span_bolddanger("This job forces a minimum opt-in setting of [GLOB.antag_opt_in_strings["[minimum_opt_in_level]"]].")
+		if (heretic_sac_target)
+			info += span_bolddanger("This job can be sacrificed by heretics.")
+		if (contractable)
+			info += span_bolddanger("This job can be targeted by contractors.")
+	//NOVA EDIT ADDITION END
 	//NOVA EDIT ADDITION START - ALTERNATIVE_JOB_TITLES
 	if(alt_title != title)
 		info += span_warning("Remember that alternate titles are purely for flavor and roleplay.")
