@@ -13,53 +13,53 @@
 ## It will always respect prior-existing values in the config, but will appropriately add more fields when they generate.
 ## It's strongly advised you create your own version of this file rather than use the one provisioned on the codebase.
 
-## The game will not read any line that starts with a '#', as to allow you to defer to codebase defaults.
-## Every value is listed commented out, showing the current codebase default.
-## To override a codebase value, edit the number and then delete the leading '#' from that line. For example:
-## #"Total Positions" = 2 becomes "Total Positions" = 5
+## The game will not read any line that is commented out with a '#', as to allow you to defer to codebase defaults.
+## If you want to override the codebase values, add the value and then uncomment that line by removing the # from the job key's name.
+## Ensure that the key is flush, do not introduce any whitespaces when you uncomment a key. For example:
+## "# Total Positions" should always be changed to "Total Positions", no additional spacing.
 ## Best of luck editing!
 
 [AI]
 "Playtime Requirements" = 300
 "Required Account Age" = 30
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 1
 "Total Positions" = 1
 
 [ASSISTANT]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = -1
 "Total Positions" = -1
 
 [ATMOSPHERIC_TECHNICIAN]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 3
 
 [BARBER]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [BARTENDER]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 1
 "Total Positions" = 1
 
 [BITRUNNER]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
-#"Spawn Positions" = 3
-#"Total Positions" = 3
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
+"Spawn Positions" = 3
+"Total Positions" = 3
 
 [BLUESHIELD]
 "Playtime Requirements" = 300
@@ -71,26 +71,25 @@
 [BOTANIST]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 3
 
 [BOUNCER]
 "Playtime Requirements" = 180
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [BRIDGE_ASSISTANT]
-#"Playtime Requirements" = 300
-#"Required Account Age" = 7
-#"Required Character Age" = 0
-#"Spawn Positions" = 0
-#"Total Positions" = 0
+"Playtime Requirements" = 300
+"Required Account Age" = 7
+"Required Character Age" = 0
+"Spawn Positions" = 0
+"Total Positions" = 0
 
 [CAPTAIN]
-#"Human Authority Whitelist Setting" = "HUMANS_ONLY"
 "Playtime Requirements" = 300
 "Required Account Age" = 14
 "Required Character Age" = 30
@@ -98,35 +97,34 @@
 "Total Positions" = 1
 
 [CARGO_GORILLA]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
-#"Spawn Positions" = 0
-#"Total Positions" = 0
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
+"Spawn Positions" = 0
+"Total Positions" = 0
 
 [CARGO_TECHNICIAN]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 4
 
 [CHAPLAIN]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 1
 "Total Positions" = 1
 
 [CHEMIST]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [CHIEF_ENGINEER]
-#"Human Authority Whitelist Setting" = "HUMANS_ONLY"
 "Playtime Requirements" = 300
 "Required Account Age" = 7
 "Required Character Age" = 30
@@ -134,7 +132,6 @@
 "Total Positions" = 1
 
 [CHIEF_MEDICAL_OFFICER]
-#"Human Authority Whitelist Setting" = "HUMANS_ONLY"
 "Playtime Requirements" = 300
 "Required Account Age" = 7
 "Required Character Age" = 30
@@ -151,68 +148,67 @@
 [COOK]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 1
 "Total Positions" = 2
 
 [CORONER]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
-#"Spawn Positions" = 1
-#"Total Positions" = 1
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
+"Spawn Positions" = 1
+"Total Positions" = 1
 
 [CORRECTIONS_OFFICER]
 "Playtime Requirements" = 0
 "Required Account Age" = 7
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [CURATOR]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [CUSTOMS_AGENT]
 "Playtime Requirements" = 180
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [CYBORG]
 "Playtime Requirements" = 0
 "Required Account Age" = 21
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 3
 "Total Positions" = 3
 
 [DETECTIVE]
 "Playtime Requirements" = 0
 "Required Account Age" = 7
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [ENGINEERING_GUARD]
 "Playtime Requirements" = 180
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [GENETICIST]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [HEAD_OF_PERSONNEL]
-#"Human Authority Whitelist Setting" = "HUMANS_ONLY"
 "Playtime Requirements" = 300
 "Required Account Age" = 10
 "Required Character Age" = 30
@@ -220,7 +216,6 @@
 "Total Positions" = 1
 
 [HEAD_OF_SECURITY]
-#"Human Authority Whitelist Setting" = "HUMANS_ONLY"
 "Playtime Requirements" = 300
 "Required Account Age" = 14
 "Required Character Age" = 30
@@ -235,51 +230,51 @@
 #"Total Positions" = 0
 
 [JANITOR]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 5
 "Total Positions" = 5
 
 [LAWYER]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [MEDICAL_DOCTOR]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 3
 "Total Positions" = 5
 
 [MIME]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 1
 "Total Positions" = 1
 
 [PARAMEDIC]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 3
 
 [PRISONER]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 5
 "Total Positions" = 5
 
 [PSYCHOLOGIST]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 1
 "Total Positions" = 1
 
@@ -291,7 +286,6 @@
 #"Total Positions" = 0
 
 [QUARTERMASTER]
-#"Human Authority Whitelist Setting" = "NON_HUMANS_ALLOWED"
 "Playtime Requirements" = 300
 "Required Account Age" = 7
 "Required Character Age" = 30
@@ -299,7 +293,6 @@
 "Total Positions" = 1
 
 [RESEARCH_DIRECTOR]
-#"Human Authority Whitelist Setting" = "HUMANS_ONLY"
 "Playtime Requirements" = 300
 "Required Account Age" = 7
 "Required Character Age" = 30
@@ -316,77 +309,77 @@
 [ORDERLY]
 "Playtime Requirements" = 180
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [ROBOTICIST]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 3
 
 [SCIENCE_GUARD]
 "Playtime Requirements" = 180
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 2
 "Total Positions" = 2
 
 [SCIENTIST]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 5
 "Total Positions" = 5
 
 [SECURITY_OFFICER]
 "Playtime Requirements" = 0
 "Required Account Age" = 7
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 8
 "Total Positions" = 8
 
 [SHAFT_MINER]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 4
 "Total Positions" = 4
 
 [STATION_ENGINEER]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 5
 "Total Positions" = 5
 
 [TELECOMMS_SPECIALIST]
-#"Playtime Requirements" = 0
-#"Required Account Age" = 0
-#"Required Character Age" = 0
-#"Spawn Positions" = 1
-#"Total Positions" = 1
+"Playtime Requirements" = 0
+"Required Account Age" = 0
+"Required Character Age" = 0
+"Spawn Positions" = 1
+"Total Positions" = 1
 
 [VETERAN_ADVISOR]
-#"Playtime Requirements" = 600
-#"Required Account Age" = 7
-#"Required Character Age" = 0
-#"Spawn Positions" = 0
-#"Total Positions" = 0
+"Playtime Requirements" = 6000
+"Required Account Age" = 7
+"Required Character Age" = 0
+"Spawn Positions" = 0
+"Total Positions" = 0
 
 [VIROLOGIST]
 "Playtime Requirements" = 0
 "Required Account Age" = 0
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 1
 "Total Positions" = 1
 
 [WARDEN]
 "Playtime Requirements" = 300
 "Required Account Age" = 7
-#"Required Character Age" = 0
+"Required Character Age" = 0
 "Spawn Positions" = 1
 "Total Positions" = 1
 
