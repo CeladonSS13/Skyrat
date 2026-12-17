@@ -94,12 +94,14 @@
 		CRASH("/datum/controller/configuration/Load() called more than once!")
 	configuration_errors ||= list()
 	InitEntries()
+	// CELADON ADDITION START - use open server_config instead of default config.txt
 	if (fexists("[directory]/config_preload.txt")) // Used for setting values such as use_server_config on server-side
 		LoadEntries("config_preload.txt")
 	if (CONFIG_GET(flag/use_server_config) && fexists("[directory]/config_server.txt"))
 		log_config("Loading config_server.txt instead of config.txt")
 		LoadEntries("config_server.txt")
 	else
+	// CELADON ADDITION END
 		if(fexists("[directory]/config.txt") && LoadEntries("config.txt") <= 1)
 			var/list/legacy_configs = list("game_options.txt", "dbconfig.txt", "comms.txt")
 			for(var/I in legacy_configs)

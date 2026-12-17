@@ -167,8 +167,10 @@
 			var/mob/dead/observer/ghost_player = player_mob
 			if(ghost_player.started_as_observer) // Exclude people who started as observers
 				continue
-		if (alive_check && SSdynamic && !SSdynamic.is_mob_considered_as_valid(player_mob, player_mob.client, allow_ghost = FALSE)) // Celadon ADDITION
-			continue // Celadon ADDITION
+		// Celadon ADDITION START
+		if (alive_check && SSdynamic && !SSdynamic.is_mob_considered_as_valid(player_mob, player_mob.client, allow_ghost = FALSE))
+			continue
+		// Celadon ADDITION END
 		active_players += player_mob
 	return active_players
 
