@@ -176,7 +176,7 @@
 #define FIRE_PRIORITY_SPEECH_CONTROLLER 900
 #define FIRE_PRIORITY_DELAYED_VERBS 950
 #define FIRE_PRIORITY_INPUT 1000 // This must always always be the max highest priority. Player input must never be lost.
-#define INIT_ORDER_DEFAULT 0
+
 
 // SS runlevels
 

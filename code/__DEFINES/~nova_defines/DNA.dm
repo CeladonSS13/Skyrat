@@ -66,8 +66,8 @@
 #define MAXIMUM_MARKINGS_PER_LIMB 3
 
 #define BODY_SIZE_NORMAL 1.00
-#define BODY_SIZE_MAX 1.2 // Celadon EDIT, original: #define BODY_SIZE_MAX 1.5
-#define BODY_SIZE_MIN 0.9 //Celadon EDIT CHANGE
+#define BODY_SIZE_MAX 1.5
+#define BODY_SIZE_MIN 0.8
 
 //In inches
 #define PENIS_MIN_GIRTH PENIS_MIN_LENGTH

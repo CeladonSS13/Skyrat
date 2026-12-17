@@ -112,14 +112,12 @@
 		"Junior Botanist",
 	)
 
-// Celadon REMOVAL START
-// /datum/job/bouncer
-// 	alt_titles = list(
-// 		"Bouncer",
-// 		"Service Guard",
-// 		"Doorman",
-// 	)
-// Celadon REMOVAL END
+/datum/job/bouncer
+	alt_titles = list(
+		"Bouncer",
+		"Service Guard",
+		"Doorman",
+	)
 
 /datum/job/corrections_officer
 	alt_titles = list(
@@ -246,13 +244,11 @@
 		"Librarian",
 	)
 
-// Celadon REMOVAL START
-// /datum/job/customs_agent
-// 	alt_titles = list(
-// 		"Customs Agent",
-// 		"Supply Guard",
-// 	)
-// Celadon REMOVAL END
+/datum/job/customs_agent
+	alt_titles = list(
+		"Customs Agent",
+		"Supply Guard",
+	)
 
 /datum/job/cyborg
 	alt_titles = list(
@@ -287,7 +283,7 @@
 		"Registered Nurse",
 	)
 
-// Celadon REMOVAL /datum/job/engineering_guard //see orderly
+/datum/job/engineering_guard //see orderly
 
 /datum/job/geneticist
 	alt_titles = list(
@@ -366,13 +362,11 @@
 		"Corporate Advocate",
 	)
 
-// Celadon REMOVAL START
-// /datum/job/orderly
-// 	alt_titles = list(
-// 		"Orderly",
-// 		"Medical Guard",
-// 	) //other dept guards' alt-titles should be kept to [department] guard to avoid confusion, unless the department gets a re-do.
-// Celadon REMOVAL END
+/datum/job/orderly
+	alt_titles = list(
+		"Orderly",
+		"Medical Guard",
+	) //other dept guards' alt-titles should be kept to [department] guard to avoid confusion, unless the department gets a re-do.
 
 /datum/job/paramedic
 	alt_titles = list(
@@ -435,7 +429,7 @@
 		"Apprentice Roboticist",
 	)
 
-// Celadon REMOVAL /datum/job/science_guard //See orderly
+/datum/job/science_guard //See orderly
 
 /datum/job/scientist
 	alt_titles = list(

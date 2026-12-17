@@ -2,7 +2,7 @@
 	title = JOB_PRISONER
 	description = "Keep yourself occupied in permabrig."
 	faction = FACTION_STATION
-	total_positions = 3		// NOVA EDIT: Original value (0)
+	total_positions = 12		// NOVA EDIT: Original value (0)
 	spawn_positions = 2
 	supervisors = "the security team"
 	exp_granted_type = EXP_TYPE_CREW

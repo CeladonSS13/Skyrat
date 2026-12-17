@@ -228,7 +228,7 @@
 	name = "Service Guard"
 	icon_state = "Bouncer"
 	icon = 'modular_nova/master_files/icons/mob/landmarks.dmi'
-/* Celadon REMOVAL START
+
 /*
 	SCIENCE GUARD DATUMS
 */
@@ -708,7 +708,7 @@
 	)
 	template_access = list(ACCESS_CAPTAIN, ACCESS_HOP, ACCESS_CHANGE_IDS)
 	job = /datum/job/bouncer
-Celadon REMOVAL END */
+
 /*
 	Departmental Batons
 */

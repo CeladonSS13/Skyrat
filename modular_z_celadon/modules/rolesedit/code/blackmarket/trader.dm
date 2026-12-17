@@ -10,8 +10,6 @@
 	uniform = /obj/item/clothing/under/rank/cargo/tech
 	shoes = /obj/item/clothing/shoes/laceup
 	id = /obj/item/card/id/advanced/chameleon/elite/black/blackmarket
-	l_pocket = null
-	r_pocket = /obj/item/shuttle_remote/bmd
 	belt = /obj/item/gun/energy/laser/retro/old
 	back = /obj/item/storage/backpack/explorer
 	backpack_contents = list(

@@ -42,11 +42,10 @@ const TAB2NAME = [
 
 const lineHeightNormal = 2.79;
 const buttonWidthNormal = 12.9;
-const lineHeightDebug = 3.09; // Celadon EDIT, original: 6.09
+const lineHeightDebug = 6.09;
 
 const DebuggingTab = (props) => {
-  const { act, data } = useBackend(); // Celadon ADDITION, added data
-  const { is_pregame, is_infinity_wildcard_disabled } = data; // Celadon ADDITION
+  const { act } = useBackend();
   return (
     <Stack fill vertical>
       <Stack.Item>
@@ -79,30 +78,6 @@ const DebuggingTab = (props) => {
           onClick={() => act('infinite_sec')}
         />
       </Stack.Item>
-      { /* Celadon ADDITION START */ }
-      <Stack.Item>
-        <Button
-          color="average"
-          disabled={is_infinity_wildcard_disabled}
-          lineHeight={lineHeightDebug}
-          icon={is_pregame ? "ellipsis-h" : "exclamation"}
-          fluid
-          onClick={() => act('disable_infinity_wildcard')}
-        >
-          <span>Disable infinity wildcard access override for </span>
-          {is_pregame ?
-          <span style={{ color: 'red' }}>
-            <b>THIS</b>
-          </span>
-          :
-          <span style={{ color: 'yellow' }}>
-            <b>NEXT</b>
-          </span>
-          }
-          <span> round </span>
-        </Button>
-      </Stack.Item>
-      { /* Celadon ADDITION END */ }
     </Stack>
   );
 };

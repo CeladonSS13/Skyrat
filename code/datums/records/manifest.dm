@@ -28,10 +28,6 @@ GLOBAL_DATUM_INIT(manifest, /datum/manifest, new)
 	// First we build up the order in which we want the departments to appear in.
 	var/list/manifest_out = list()
 	for(var/datum/job_department/department as anything in SSjob.joinable_departments)
-		// Celadon ADDITION START
-		if(department.department_name == DEPARTMENT_SILICON || department.department_name == DEPARTMENT_CENTRAL_COMMAND)
-			continue
-		// Celadon ADDITION END
 		manifest_out[department.department_name] = list()
 	manifest_out[DEPARTMENT_UNASSIGNED] = list()
 
@@ -69,14 +65,7 @@ GLOBAL_DATUM_INIT(manifest, /datum/manifest, new)
 				"trim" = trim,
 				"active" = active_status,  // Celadon ADDITION
 				)
-			// Celadon ADDITION START
-			var/department_key = department.department_name
-			if(trim == DEPARTMENT_SILICON || department_key == DEPARTMENT_SILICON)
-				continue // no silicons in CREW manifest
-			if(trim == DEPARTMENT_CENTRAL_COMMAND || department_key == DEPARTMENT_CENTRAL_COMMAND)
-				continue // don't show them as "central command", only to other departments (command)
-			// Celadon ADDITION END
-			var/list/department_list = manifest_out[department_key] // Celadon EDIT, original: var/list/department_list = manifest_out[department.department_name]
+			var/list/department_list = manifest_out[department.department_name]
 			if(istype(job, department.department_head))
 				department_list.Insert(1, null)
 				department_list[1] = entry

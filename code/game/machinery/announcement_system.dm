@@ -18,7 +18,7 @@ GLOBAL_LIST_EMPTY(announcement_systems)
 
 	///All possible announcements and their local configurations
 	var/list/datum/aas_config_entry/config_entries = list()
-	var/datum/nttc_configuration/nttc = new() //Celadon ADDITION
+
 	///The headset that we use for broadcasting
 	var/obj/item/radio/headset/radio
 	///AIs headset support all stations channels, but it may require an override for away site or syndie AASs.
@@ -338,7 +338,7 @@ GLOBAL_LIST_EMPTY(announcement_systems)
 /datum/aas_config_entry/arrival
 	name = "Global: Arrival Announcement"
 	announcement_lines_map = list(
-		"Message" = "Сотрудник %PERSON в должности %RANK прибыл")
+		"Message" = "%PERSON has signed up as %RANK")
 	vars_and_tooltips_map = list(
 		"PERSON" = "will be replaced with their name.",
 		"RANK" = "with their job."
@@ -356,7 +356,7 @@ GLOBAL_LIST_EMPTY(announcement_systems)
 /datum/aas_config_entry/newhead
 	name = "Departmental: Head Announcement"
 	announcement_lines_map = list(
-		"Message" = "Прибыл глава отдела - %PERSON, %RANK.")
+		"Message" = "%PERSON, %RANK, is the department head.")
 	vars_and_tooltips_map = list(
 		"PERSON" = "will be replaced with their name.",
 		"RANK" = "with their job."
@@ -371,30 +371,10 @@ GLOBAL_LIST_EMPTY(announcement_systems)
 		"ER)#R - B*@ TEXT F*O(ND!",
 		"AAS.exe is not responding. NanoOS is searching for a solution to the problem.")
 
-// Celadon ADD START
-/datum/aas_config_entry/newcentcom
-	name = "Departmental CentCom Announcement"
-	announcement_lines_map = list(
-		"Message" = "Прибыл представитель Центрального Командования - %PERSON, %RANK.")
-	vars_and_tooltips_map = list(
-		"PERSON" = "will be replaced with their name.",
-		"RANK" = "with their job."
-	)
-
-/datum/aas_config_entry/newcentcom/act_up()
-	. = ..()
-	if (.)
-		return
-
-	announcement_lines_map["Message"] = pick("OV#RL()D: \[UNKNOWN??\] DET*#CT)D!",
-		"ER)#R - B*@ TEXT F*O(ND!",
-		"AAS.exe is not responding. NanoOS is searching for a solution to the problem.")
-// Celadon ADD END
-
 /datum/aas_config_entry/researched_node
 	name = "Science Alert: Research Node Announcement"
 	announcement_lines_map = list(
-		"Message" = "Узел %NODE был исследован")
+		"Message" = "The %NODE techweb node has been researched")
 	vars_and_tooltips_map = list(
 		"NODE" = "will be replaced with the researched node."
 	)
@@ -413,14 +393,14 @@ GLOBAL_LIST_EMPTY(announcement_systems)
 /datum/aas_config_entry/arrivals_broken
 	name = "Engineering Alert: Arrivals Shuttle Malfunction Announcement"
 	announcement_lines_map = list(
-		"Message" = "Шаттл прибытия был поврежден. Происходит стыковка для ремонта...")
+		"Message" = "The arrivals shuttle has been damaged. Docking for repairs...")
 	general_tooltip = "Broadcasted, when arrivals shuttle docks for repairs. No replacable variables provided."
 	modifiable = FALSE
 
 /datum/aas_config_entry/announce_officer
 	name = "Security Alert: Officer Arrival Announcement"
 	announcement_lines_map = list(
-		"Message" = "Офицер %OFFICER был прикреплен к %DEPARTMENT.")
+		"Message" = "Officer %OFFICER has been assigned to %DEPARTMENT.")
 	vars_and_tooltips_map = list(
 		"OFFICER" = "will be replaced with the officer's name.",
 		"DEPARTMENT" = "with the department they were assigned to."

@@ -521,10 +521,12 @@ GLOBAL_VAR(first_officer)
 	to_chat(user,span_notice("You toggle [src] [active ? "on":"off"]."))
 	to_chat(user,span_warning("The scrambling signal can be now tracked by GPS."))
 	START_PROCESSING(SSobj,src)
+
 /obj/machinery/shuttle_scrambler/nri/Destroy()
 	if (active)
 		STOP_PROCESSING(SSobj,src)
-	..()
+	return ..()
+
 /obj/machinery/shuttle_scrambler/nri/process()
 	if(active)
 		if(is_station_level(z))

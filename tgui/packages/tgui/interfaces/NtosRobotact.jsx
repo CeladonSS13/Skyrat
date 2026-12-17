@@ -202,12 +202,14 @@ export const NtosRobotactContent = (props) => {
                         onClick={() => act('toggleSensors')}
                       />
                     </LabeledList.Item>
-                    <LabeledList.Item label="Change Voice">
+                    {/* NOVA EDIT ADDITION START */}
+                    <LabeledList.Item label="Camera Status">
                       <Button
-                        content="SELECT"
-                        onClick={() => act('changeVoice')}
+                        content={wireCamera}
+                        onClick={() => act('cameraToggle')}
                       />
                     </LabeledList.Item>
+                    {/* NOVA EDIT ADDITION END */}
                     <LabeledList.Item
                       label={`Stored Photos (${printerPictures})`}
                     >

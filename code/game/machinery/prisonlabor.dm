@@ -57,8 +57,10 @@
 		pressing = FALSE
 		update_appearance()
 		return FALSE
-	if (!pressing) // Celadon ADDITION
-		return FALSE // Celadon
+		// CELADON ADD START
+	if (!pressing)
+		return FALSE
+		// CELADON ADD END
 
 	use_energy(active_power_usage)
 	to_chat(user, span_notice("You finish pressing a new license plate!"))

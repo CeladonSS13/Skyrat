@@ -67,13 +67,13 @@ const BASEICONS = {
   Virologist: 'virus',
   Barber: 'scissors',
   Blueshield: 'shield-dog',
-  // Celadon REMOVAL Bouncer: 'shield-heart',
+  Bouncer: 'shield-heart',
   'Corrections Officer': 'hands-bound',
-  // Celadon REMOVAL 'Customs Agent': 'shield-heart',
-  // Celadon REMOVAL 'Engineering Guard': 'shield-heart',
+  'Customs Agent': 'shield-heart',
+  'Engineering Guard': 'shield-heart',
   'Nanotrasen Consultant': 'clipboard-check',
-  // Celadon REMOVAL Orderly: 'shield-heart',
-  // Celadon REMOVAL 'Science Guard': 'shield-heart',
+  Orderly: 'shield-heart',
+  'Science Guard': 'shield-heart',
   'Security Medic': 'heart-pulse',
   // NOVA EDIT END
 } as const;
@@ -119,7 +119,7 @@ const ALTTITLES = {
   Herbalist: BASEICONS.Botanist,
   Florist: BASEICONS.Botanist,
   // Bouncer - shield-heart
-  // Celadon REMOVAL 'Service Guard': BASEICONS.Bouncer,
+  'Service Guard': BASEICONS.Bouncer,
   // Captain - crown
   'Station Commander': BASEICONS.Captain,
   'Commanding Officer': BASEICONS.Captain,

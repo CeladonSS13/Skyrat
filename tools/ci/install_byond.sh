@@ -14,14 +14,7 @@ else
   rm -rf "$HOME/BYOND"
   mkdir -p "$HOME/BYOND"
   cd "$HOME/BYOND"
-	# Celadon EDIT START
-	curl --fail -H "User-Agent: tgstation/1.0 CI Script" \
-  "http://www.byond.com/download/build/${BYOND_MAJOR}/${BYOND_MAJOR}.${BYOND_MINOR}_byond_linux.zip" -o byond.zip \
-  || {
-    echo "Byond download failed, trying mirror..."
-		curl "https://github.com/skyrat1984test/skyrat1984test/releases/latest/download/byond_linux.zip" -L -o byond.zip
-  }
-	# Celadon EDIT END
+  curl -H "User-Agent: tgstation/1.0 CI Script" "http://www.byond.com/download/build/${BYOND_MAJOR}/${BYOND_MAJOR}.${BYOND_MINOR}_byond_linux.zip" -o byond.zip
   unzip byond.zip
   rm byond.zip
   cd byond

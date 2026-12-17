@@ -150,6 +150,15 @@
 	WILDCARD_NAME_COMMAND = list(limit = 4, usage = list()), \
 	WILDCARD_NAME_AWAY = list(limit = 8, usage = list()) \
 )
+
+// temporary expanded card, basically can hold all station access without really gold limit
+#define  WILDCARD_LIMIT_BASIC_EXPANDED list( \
+	WILDCARD_NAME_COMMON = list(limit = -1, usage = list()), \
+	WILDCARD_NAME_COMMAND = list(limit = 16, usage = list()), \
+	WILDCARD_NAME_PRV_COMMAND = list(limit = 8, usage = list()), \
+	WILDCARD_NAME_CAPTAIN = list(limit = 1, usage = list()) \
+)
+
 //pda painter
 #define PDA_PAINTER_CENTCOM (1<<0)
 #define PDA_PAINTER_TARKON (1<<1)

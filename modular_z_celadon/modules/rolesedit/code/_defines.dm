@@ -1,3 +1,7 @@
+//bank account
+/datum/bank_account
+	var/paycheck_desc = "Nanotrasen: Salary"
+
 //outfit code
 /datum/outfit
 	var/role_job = /datum/job/ghost_role
@@ -16,10 +20,6 @@
 		var/obj/item/card/id/id_card = owner.wear_id
 		id_card.registered_account = offstation_bank_account
 	return
-
-//job code
-/datum/job
-	var/disable_all_loadout = FALSE
 
 //airlocks
 /obj/item/electronics/airlock/special

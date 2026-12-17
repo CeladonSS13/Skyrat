@@ -102,22 +102,13 @@
 	switch (scanmode)
 		if (SCANMODE_HEALTH)
 			last_scan_text = healthscan(user, M, mode, advanced, tochat = readability_check)
-			// Celadon ADDITION START
-			last_scan_title = "Analyzing results for <b>[M]</b>"
-			if(readability_check)
-				show_results(user)
-			// Celadon ADDITION END
 			if((M.health / M.maxHealth) > CLEAN_BILL_OF_HEALTH_RATIO)
 				last_healthy_scanned = WEAKREF(M)
 			else
 				last_healthy_scanned = null
 		if (SCANMODE_WOUND)
 			if(readability_check)
-				last_scan_text = woundscan(user, M, src) // Celadon EDIT, original: woundscan(user, M, src)
-				// Celadon ADDITION START
-				last_scan_title = "Wound analyze results for <b>[M]</b>"
-				show_results(user)
-				// Celadon ADDITION END
+				woundscan(user, M, src)
 
 	add_fingerprint(user)
 
@@ -683,16 +674,13 @@
 			playsound(simple_scanner, 'sound/machines/ping.ogg', 50, FALSE)
 			to_chat(user, span_notice("\The [simple_scanner] makes a happy ping and briefly displays a smiley face with several exclamation points! It's really excited to report that [patient] has no wounds!"))
 			simple_scanner.show_emotion(AID_EMOTION_HAPPY)
-		var/to_return_msg = "<span class='notice ml-1'>No wounds detected in subject.</span>" // Celadon ADDITION
-		to_chat(user, to_return_msg) // Celadon EDIT, original: to_chat(user, "<span class='notice ml-1'>No wounds detected in subject.</span>")
-		return to_return_msg // Celadon ADDITION
+		to_chat(user, "<span class='notice ml-1'>No wounds detected in subject.</span>")
 	else
 		to_chat(user, custom_boxed_message("blue_box", jointext(render_list, "")), type = MESSAGE_TYPE_INFO)
 		if(simple_scan)
 			var/obj/item/healthanalyzer/simple/simple_scanner = scanner
 			simple_scanner.show_emotion(AID_EMOTION_WARN)
 			playsound(simple_scanner, 'sound/machines/beep/twobeep.ogg', 50, FALSE)
-		return render_list // Celadon ADDITION
 
 
 /obj/item/healthanalyzer/simple

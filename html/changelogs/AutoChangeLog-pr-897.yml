@@ -1,0 +1,5 @@
+author: "Arceniu"
+delete-after: True
+changes:
+  - rscdel: "Reverted health analyzer scan report"
+  - rscdel: "Removed unused admin spawnable ashwalkers"
