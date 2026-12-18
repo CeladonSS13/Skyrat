@@ -1,4 +1,6 @@
-﻿
+﻿##  Celadon added
+
+
 AUTO_CRYO_SSD_MIN 25
 
 ## Uncomment this to shut down the world any time it would normally reboot
@@ -29,3 +31,80 @@ INFINITE_ACCESS_SLOTS
 
 ## CELADON ADDITION: Max online when restart vote is available for players
 VOTE_RESTART_MAX_ONLINE 5
+
+##  Celadon Overrides
+
+SERVERNAME [RU] [LRP] Celadon Skyrat
+
+SERVERTAGLINE Celadon Skyrat
+
+DISCORD_LINK https://discord.gg/rxsggTJzY3
+
+STATIONNAME NSS Skyrat
+
+LOBBY_COUNTDOWN 300
+
+#ADMIN_LEGACY_SYSTEM
+
+USE_EXP_TRACKING
+
+USE_EXP_RESTRICTIONS_HEADS
+
+USE_EXP_RESTRICTIONS_HEADS_HOURS 5
+
+USE_EXP_RESTRICTIONS_HEADS_DEPARTMENT
+
+USE_EXP_RESTRICTIONS_OTHER
+
+USE_EXP_RESTRICTIONS_ADMIN_BYPASS
+
+ALLOW_VOTE_RESTART
+
+DEFAULT_NO_VOTE
+
+ALLOW_RESPAWN 2
+
+RESPAWN_DELAY 0
+
+GUEST_BAN
+
+#IPINTEL_REJECT_BAD
+
+## Wiki address
+WIKIURL https://skyrat.celadon.pro/index.php
+
+## Rules address
+RULESURL https://skyrat.celadon.pro/index.php/Правила_Сервера
+
+## Github address
+GITHUBURL https://github.com/CeladonSS13/Skyrat
+
+BANAPPEALS https://discord.gg/rxsggTJzY3
+
+INVOKE_YOUTUBEDL yt-dlp
+
+REQUEST_INTERNET_ALLOWED youtube\.com\/watch\?v=,youtu\.be\/,soundcloud\.com\/,bandcamp\.com\/track\/,drive\.google\.com\/file\/d\/
+
+LOAD_JOBS_FROM_TXT
+
+EXTREME_POPCAP 120
+
+AUTOADMIN_RANK Admin
+
+RESUME_AFTER_INITIALIZATIONS
+
+HARD_DELETES_OVERRUN_THRESHOLD 0.05
+
+HARD_DELETES_OVERRUN_LIMIT 10
+
+CACHE_ASSETS 60
+
+#CLIENT_WARN_VERSION 516
+#CLIENT_WARN_BUILD 1662
+#CLIENT_WARN_POPUP
+#CLIENT_WARN_MESSAGE Byond released 516 as the stable release. This comes bundled with a host of niceties, including image generation for UIs and :: operators.
+CLIENT_ERROR_VERSION 516
+CLIENT_ERROR_MESSAGE Your version of byond is not supported. Please upgrade.
+CLIENT_ERROR_BUILD 1648
+
+#GENERATE_ASSETS_IN_INIT
