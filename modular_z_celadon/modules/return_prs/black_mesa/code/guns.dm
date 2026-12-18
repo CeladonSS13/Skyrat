@@ -56,7 +56,6 @@
 	eject_empty_sound = 'modular_z_celadon/modules/return_prs/gunsgalore/sound/guns/interact/mp5_magout.ogg'
 	bolt_drop_sound = 'modular_z_celadon/modules/return_prs/gunsgalore/sound/guns/interact/mp5_boltforward.ogg'
 	fire_sound = 'modular_z_celadon/modules/return_prs/gunsgalore/sound/guns/fire/mp5_fire.ogg'
-	alternative_fire_sound = 'modular_z_celadon/modules/return_prs/gunsgalore/sound/guns/fire/mp5_fire_suppressed.ogg'
 	suppressed_sound = 'modular_z_celadon/modules/return_prs/gunsgalore/sound/guns/fire/mp5_fire_suppressed.ogg'
 	weapon_weight = WEAPON_MEDIUM
 	w_class = WEIGHT_CLASS_NORMAL

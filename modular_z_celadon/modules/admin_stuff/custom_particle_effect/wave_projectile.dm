@@ -46,7 +46,6 @@
 	plane = ABOVE_GAME_PLANE
 	hitsound = 'modular_z_celadon/modules/admin_stuff/custom_particle_effect/sound/loud_slash.ogg'
 	hitsound_wall = 'modular_z_celadon/modules/admin_stuff/custom_particle_effect/sound/loud_slash.ogg'
-	always_impact_on_living = TRUE
 
 	var/effect_on_hit = /datum/status_effect/black_flame
 	var/particle_type_flying = /particles/custom_effect/two_color_darkred_black
