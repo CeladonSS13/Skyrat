@@ -1,7 +1,7 @@
 ﻿##  Celadon added
 
 
-AUTO_CRYO_SSD_MIN 25
+AUTO_CRYO_SSD_MIN 360
 
 ## Uncomment this to shut down the world any time it would normally reboot
 #SHUTDOWN_ON_REBOOT
@@ -20,8 +20,8 @@ INFINITE_ACCESS_SLOTS
 ## legacy system uses the .txt files in the data folder instead.
 ## You need to set up your database to use the SQL-based system.
 ## These flags are automatically enabled if SQL_ENABLED isn't.
-#CENTCOM_LEGACY_SYSTEM
-#NO_READMIN_LEGACY_SYSTEM
+CENTCOM_LEGACY_SYSTEM
+NO_READMIN_LEGACY_SYSTEM
 
 # Comment to disable removal of gun safety from guns
 #GUN_SAFETY_DISABLED
