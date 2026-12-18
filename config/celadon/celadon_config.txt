@@ -23,3 +23,9 @@ INFINITE_ACCESS_SLOTS
 
 # Comment to disable removal of gun safety from guns
 #GUN_SAFETY_DISABLED
+
+## Disables all tutorials if uncommented
+#DISABLE_TUTORIALS
+
+## CELADON ADDITION: Max online when restart vote is available for players
+VOTE_RESTART_MAX_ONLINE 5
