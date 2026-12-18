@@ -222,7 +222,7 @@ MINIMAL_ACCESS_THRESHOLD 20
 #SECURITY_HAS_MAINT_ACCESS
 
 ## Uncomment to give everyone maint access.
-EVERYONE_HAS_MAINT_ACCESS
+#EVERYONE_HAS_MAINT_ACCESS
 
 ## Comment this out this to make security officers spawn in departmental security posts
 #SEC_START_BRIG
@@ -256,7 +256,7 @@ NEAR_DEATH_EXPERIENCE
 ## Set to 4 for "specified", silicons will start with an existing lawset. (If no specified lawset is identified, the AI will spawn with asimov.)
 
 
-DEFAULT_LAWS 3
+DEFAULT_LAWS 0
 
 ## SILICON ASIMOV SUPERIORITY OVERRIDE ###
 ## This makes "Asimov Superiority" show up as a perk for humans in the character creation menu even if asimov is not the default lawset, such as when used with asimov++
@@ -269,7 +269,7 @@ DEFAULT_LAWS 3
 ## See datums\ai_laws.dm for the full law lists
 ## IE, SPECIFIED_LAWS asimovpp, SPECIFIED_LAWS robocop, SPECIFIED_LAWS antimov
 
-SPECIFIED_LAWS asimov
+SPECIFIED_LAWS asimovpp
 
 ## RANDOM LAWS ##
 ## ------------------------------------------------------------------------------------------
@@ -278,7 +278,7 @@ SPECIFIED_LAWS asimov
 
 ## standard-ish laws. These are fairly ok to run
 RANDOM_LAWS asimov
-#RANDOM_LAWS asimovpp
+RANDOM_LAWS asimovpp
 RANDOM_LAWS paladin
 RANDOM_LAWS robocop
 RANDOM_LAWS corporate
@@ -319,11 +319,11 @@ LAW_WEIGHT custom,0
 ## standard-ish laws. These are fairly ok to run
 ## Unique AI station trait uses weights so we don't want asimov
 #NOVA EDIT ADDITION BEGIN
-# Celadon REMOVAL: LAW_WEIGHT armadyne_safeguard,40
-# Celadon REMOVAL: LAW_WEIGHT dagothbot,8
+LAW_WEIGHT armadyne_safeguard,40
+LAW_WEIGHT dagothbot,8
 #NOVA EDIT ADDITION END
-LAW_WEIGHT asimov,5
-#LAW_WEIGHT asimovpp,5
+LAW_WEIGHT asimov,0
+LAW_WEIGHT asimovpp,5
 LAW_WEIGHT paladin,5
 LAW_WEIGHT paladin5,5
 LAW_WEIGHT robocop,5
@@ -407,7 +407,7 @@ ROUNDSTART_RACES mammal
 ROUNDSTART_RACES vulpkanin
 ROUNDSTART_RACES tajaran
 ROUNDSTART_RACES akula
-#ROUNDSTART_RACES unathi
+ROUNDSTART_RACES unathi
 ROUNDSTART_RACES skrell
 ROUNDSTART_RACES humanoid
 ROUNDSTART_RACES xeno
@@ -427,12 +427,8 @@ ROUNDSTART_RACES abductorweak
 ROUNDSTART_RACES golemweak
 ROUNDSTART_RACES dullahan
 ROUNDSTART_RACES kobold
-## ROUNDSTART_RACES protean //disabled untill update
 ROUNDSTART_RACES shadekin
 ROUNDSTART_RACES holosynth
-
-## Celadon RACES DOWN THERE
-
 
 ##-------------------------------------------------------------------------------------------
 
@@ -499,7 +495,7 @@ BOMBCAP 20
 ## a less lootfilled or smaller or less round effecting ruin costs less to
 ## spawn, while the converse is true. Alter this number to affect the amount
 ## of ruins.
-LAVALAND_BUDGET 30
+LAVALAND_BUDGET 0
 
 ## Ice Moon Budget
 ICEMOON_BUDGET 90
@@ -508,7 +504,7 @@ ICEMOON_BUDGET 90
 OCEAN_BUDGET 60
 
 ## Space Ruin Budget
-Space_Budget 30
+Space_Budget 0
 
 ## Time in ds from when a player latejoins till the arrival shuttle docks at the station
 ## Must be at least 30. At least 55 recommended to be visually/aurally appropriate
@@ -592,7 +588,7 @@ NEGATIVE_STATION_TRAITS 3 1
 # Uncomment to disable Quirk point balancing for the server and clients.
 # If enabled, players will be able to select positive quirks without first selecting negative quirks.
 # If enabled, randomized Quirks will still use points internally, in order to maintain balance.
-# DISABLE_QUIRK_POINTS
+DISABLE_QUIRK_POINTS
 
 # The maximum amount of positive quirks one character can have at roundstart.
 # If set to -1, then players will be able to select any quantity of positive quirks.

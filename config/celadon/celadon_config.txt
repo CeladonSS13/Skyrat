@@ -32,7 +32,7 @@ INFINITE_ACCESS_SLOTS
 ## CELADON ADDITION: Max online when restart vote is available for players
 VOTE_RESTART_MAX_ONLINE 5
 
-##  Celadon Overrides
+##  Celadon Overrides TG
 
 SERVERNAME [RU] [LRP] Celadon Skyrat
 
@@ -108,3 +108,53 @@ CLIENT_ERROR_MESSAGE Your version of byond is not supported. Please upgrade.
 CLIENT_ERROR_BUILD 1648
 
 #GENERATE_ASSETS_IN_INIT
+
+##  Celadon Overrides Game Options
+
+EVERYONE_HAS_MAINT_ACCESS
+
+DEFAULT_LAWS 3
+
+SPECIFIED_LAWS asimov
+
+#RANDOM_LAWS asimovpp
+
+LAW_WEIGHT asimov,5
+#LAW_WEIGHT asimovpp,5
+
+#LAW_WEIGHT armadyne_safeguard,0
+#LAW_WEIGHT dagothbot,0
+
+#ROUNDSTART_RACES unathi
+
+LAVALAND_BUDGET 30
+
+Space_Budget 30
+
+# DISABLE_QUIRK_POINTS
+
+##  Celadon Overrides NOVA
+
+CRYO_MIN_SSD_TIME 25
+
+#AUTOTRANSFER
+
+ALLOW_VOTE_TRANSFER
+
+VOTE_AUTOTRANSFER_MAXIMUM -1
+
+# COMBAT_INDICATOR
+
+SPLIT_THREAT_BUDGET
+
+RUSSIAN_TEXT_FORMATION
+
+ICECATS_POLICY_LINK "https://skyrat.celadon.pro/index.php/Политика_гост-ролей#Ледоходцы_(Icewalkers)"
+
+#DONATOR_LEGACY_SYSTEM
+#MENTOR_LEGACY_SYSTEM
+#NOVA_STAR_LEGACY_SYSTEM
+
+DISABLE_ANTAG_OPT_IN_PREFERENCES
+
+#SHOW_JOB_ESTIMATION
