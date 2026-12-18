@@ -44,11 +44,6 @@ Include = BUILD ADMIN FUN SERVER POSSESS POLL VAREDIT SOUND SPAWN
 Exclude = AUTOADMIN
 Edit =
 
-Name = Discord Moderator
-Include =
-Exclude =
-Edit =
-
 Name = Mentor
 Include = AUTOADMIN
 Exclude =
