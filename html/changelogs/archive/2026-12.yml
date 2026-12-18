@@ -2,3 +2,8 @@
   Arceniu:
   - rscdel: Removed old unused mapp fluff
   - server: reverted rust to upstream
+2026-12-18:
+  Arceniu:
+  - rscdel: Reverted health analyzer scan report
+  - rscdel: Removed unused admin spawnable ashwalkers
+  - rscdel: Removed edit of ammo description
