@@ -32,5 +32,5 @@
 	if(isgun(fired_from))
 		var/obj/item/gun/shot_from = fired_from
 		if(shot_from.chambered == shell)
-			shot_from.set_chambered(null) // Celadon EDIT, original: shot_from.chambered = null
+			shot_from.chambered = null //Nuke it. Nuke it now.
 	QDEL_NULL(shell)

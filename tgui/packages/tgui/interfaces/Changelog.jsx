@@ -230,7 +230,7 @@ export class Changelog extends Component {
           {/* Celadon REMOVAL {'Current project maintainers can be found '} */}
           {/* Celadon REMOVAL <a href="https://github.com/NovaSector?tab=members">here</a> */}
           {'Recent GitHub contributors can be found '} {/* Celadon EDIT */}
-          <a href="https://github.com/skyrat1984test/skyrat1984test/pulse/monthly"> {/* Celadon EDIT */}
+          <a href="https://github.com/CeladonSS13/Skyrat/pulse/monthly"> {/* Celadon EDIT */}
             here
           </a>
           .

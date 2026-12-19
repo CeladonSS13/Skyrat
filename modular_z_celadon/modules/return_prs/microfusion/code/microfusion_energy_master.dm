@@ -80,7 +80,7 @@
 	. = ..()
 	if(!(. & EMP_PROTECT_CONTENTS))
 		cell.use(round(cell.charge / severity))
-		set_chambered(null)
+		chambered = null //we empty the chamber
 		recharge_newshot() //and try to charge a new shot
 		update_appearance()
 
@@ -154,7 +154,7 @@
 /obj/item/gun/microfusion/recharge_newshot()
 	if (!microfusion_lens || !cell || !phase_emitter)
 		return
-	set_chambered(microfusion_lens)
+	chambered = microfusion_lens
 	if(!chambered.loaded_projectile)
 		chambered.newshot()
 
@@ -162,7 +162,7 @@
 	if(chambered && !chambered.loaded_projectile && cell) //if loaded_projectile is null, i.e the shot has been fired...
 		var/obj/item/ammo_casing/energy/shot = chambered
 		cell.use(shot.e_cost + extra_power_usage)//... drain the cell
-	set_chambered(null)
+	chambered = null //either way, released the prepared shot
 	recharge_newshot() //try to charge a new shot
 
 /obj/item/gun/microfusion/process_fire(atom/target, mob/living/user, message = TRUE, params = null, zone_override = "", bonus_spread = 0)

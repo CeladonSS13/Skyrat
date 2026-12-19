@@ -261,7 +261,4 @@ define_sanity_output.txt
 
 # Running OpenDream locally
 tgstation.json
-
-# Ignore preload config (should be modified on server if you know what you're doing)
-/config/config_preload.txt
 rust_g64.dll
