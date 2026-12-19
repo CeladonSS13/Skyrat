@@ -2,7 +2,6 @@
 	"file": "tgstation.dme",
 	"scannable_directory": "modular_z_celadon/",
 	"subdirectories": true,
-	"excluded_files": [
-	],
+	"excluded_files": [],
 	"forbidden_includes": []
 }

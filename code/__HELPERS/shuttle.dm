@@ -338,7 +338,10 @@ GLOBAL_LIST_EMPTY(shuttle_frames_by_turf)
 		else if(areas)
 			areas[custom_area] = area_turfs - turfs_not_in_frame
 		turfs -= area_turfs
-	var/counter = 0 // Celadon ADDITION
+	// Celadon ADDITION START
+	// Now shuttles building shouldn't freeze server and throw runtime instead.
+	var/counter = 0
+	// Celadon ADDITION END
 	while(length(turfs) && counter < 1000) // Celadon EDIT, ORIGINAL: while(length(turfs))
 		var/turf/checked_turf = pick(turfs)
 		var/area/checked_area = checked_turf.loc

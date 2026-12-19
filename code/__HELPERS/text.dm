@@ -159,7 +159,7 @@
  * * cap_at_start - capitalize the start of words. False is good for modular computer file names.
  */
 /proc/reject_bad_name(t_in, allow_numbers = TRUE, max_length = MAX_NAME_LEN, ascii_only = TRUE, strict = FALSE, cap_after_symbols = TRUE, cap_at_start = TRUE) // NOVA EDIT CHANGE - allow_numbers to TRUE - ORIGINAL: /proc/reject_bad_name(t_in, allow_numbers = FALSE, max_length = MAX_NAME_LEN, ascii_only = TRUE, strict = FALSE, cap_after_symbols = TRUE, cap_at_start = TRUE)
-	if(!istext(t_in))
+	if(!istext(t_in)) // Celadon ADDITION - additional protection
 		return //Rejects the input if it is null
 
 	var/number_of_alphanumeric = 0
@@ -179,12 +179,12 @@
 		switch(text2ascii(char))
 
 			// A  .. Z
-			if(65 to 90, 1040 to 1071, 1025) //Uppercase Letters //Celadon EDIT CHANGE
+			if(65 to 90, 1040 to 1071, 1025) //Uppercase Letters //Celadon EDIT CHANGE - Cyrillic support
 				number_of_alphanumeric++
 				last_char_group = LETTERS_DETECTED
 
 			// a  .. z
-			if(97 to 122, 1072 to 1103, 1105) //Lowercase Letters //Celadon EDIT CHANGE
+			if(97 to 122, 1072 to 1103, 1105) //Lowercase Letters //Celadon EDIT CHANGE = Cyrillic support
 				if(((last_char_group == NO_CHARS_DETECTED || last_char_group == SPACES_DETECTED) && cap_at_start) || (cap_after_symbols && last_char_group == SYMBOLS_DETECTED)) //start of a word
 					char = uppertext(char)
 				number_of_alphanumeric++
@@ -319,7 +319,7 @@
 /**
  * Truncate a string to the given length
  *
- * Will only truncate if the string is larger than the length
+ * Will only truncate if the string is larger than the length and *ignores unicode concerns*
  *
  * This exists soley because trim does other stuff too.
  *
@@ -328,7 +328,7 @@
  * * max_length - integer length to truncate at
  */
 /proc/truncate(text, max_length)
-	if(length_char(text) > max_length)
+	if(length(text) > max_length)
 		return copytext_char(text, 1, max_length)
 	return text
 
