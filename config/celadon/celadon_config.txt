@@ -1,7 +1,7 @@
 ﻿##  Celadon added
 
 
-AUTO_CRYO_SSD_MIN 360
+AUTO_CRYO_SSD_MIN 1440
 
 ## Uncomment this to shut down the world any time it would normally reboot
 #SHUTDOWN_ON_REBOOT
