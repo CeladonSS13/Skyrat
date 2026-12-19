@@ -1,4 +1,0 @@
-author: "Arceniu"
-delete-after: True
-changes:
-  - server: "removed server config - now celadon config file used for overrides and custom"

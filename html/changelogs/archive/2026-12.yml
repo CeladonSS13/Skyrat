@@ -7,3 +7,7 @@
   - rscdel: Reverted health analyzer scan report
   - rscdel: Removed unused admin spawnable ashwalkers
   - rscdel: Removed edit of ammo description
+2026-12-19:
+  Arceniu:
+  - server: removed server config - now celadon config file used for overrides and
+      custom
