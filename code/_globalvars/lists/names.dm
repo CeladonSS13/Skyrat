@@ -1,4 +1,4 @@
-// SS1984 EDIT - file modified like: "strings/names/" -> convert_to_localized_path()
+// SS1984 EDIT - file was mass modified like: "strings/names/" -> convert_to_localized_path()
 // see function here code/__HELPERS/~z_celadon_helpers/localize.dm
 
 GLOBAL_LIST_INIT(ai_names, world.file2list(convert_to_localized_path("ai.txt")))
