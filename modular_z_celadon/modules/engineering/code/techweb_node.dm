@@ -1,5 +1,5 @@
 /datum/techweb_node/engineering/New()
-	design_ids += list(
-		"rad_collector",
+	unlocked_designs += list(
+		/datum/design/board/rad_collector,
 	)
 	return ..()

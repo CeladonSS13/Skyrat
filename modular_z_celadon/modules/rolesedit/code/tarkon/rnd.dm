@@ -2,7 +2,6 @@
 /datum/design/tarkon_id
 	name = "Tarkon Identification Card"
 	desc = "A card used to provide ID and determine access across the Port Tarkon. Has an integrated digital display and advanced microchips."
-	id = "tarkonidcard"
 	build_type = PROTOLATHE | AWAY_LATHE
 	materials = list(
 		/datum/material/plastic = SMALL_MATERIAL_AMOUNT * 2,
@@ -14,5 +13,7 @@
 	)
 
 /datum/techweb_node/tarkon/New()
-	design_ids += "tarkonidcard"
+	unlocked_designs += list(
+		/datum/design/tarkon_id,
+	)
 	return ..()
