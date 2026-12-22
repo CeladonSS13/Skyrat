@@ -51,7 +51,7 @@
 
 /obj/item/gun/syringe/smartdart/Initialize(mapload)
 	. = ..()
-	set_chambered(new /obj/item/ammo_casing/syringegun/dart(src)) // Celadon EDIT, original: chambered = new /obj/item/ammo_casing/syringegun/dart(src)
+	chambered = new /obj/item/ammo_casing/syringegun/dart(src)
 
 /obj/item/gun/syringe/smartdart/give_gun_safeties()
 	return
