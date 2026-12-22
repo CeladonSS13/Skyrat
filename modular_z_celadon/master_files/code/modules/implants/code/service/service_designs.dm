@@ -1,6 +1,5 @@
 /datum/design/soup_pot
 	name = "Soup Pot"
-	id = "souppot"
 	build_type = AUTOLATHE | PROTOLATHE | AWAY_LATHE
 	materials = list(/datum/material/iron =SHEET_MATERIAL_AMOUNT*5, /datum/material/bluespace =SMALL_MATERIAL_AMOUNT*4)
 	category = list(RND_CATEGORY_INITIAL, RND_CATEGORY_EQUIPMENT)

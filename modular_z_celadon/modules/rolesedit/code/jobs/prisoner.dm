@@ -41,7 +41,6 @@
 /datum/design/permabrig_key
 	name = "prison radio encryption key"
 	desc = "Radio encryption key to hear prison channel."
-	id = "permabrig_key"
 	build_path = /obj/item/encryptionkey/prison
 	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT*0.25, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.25)
@@ -52,7 +51,6 @@
 
 /datum/design/permabrig_headset
 	name = "prison headset"
-	id = "permabrig_headset"
 	build_path = /obj/item/radio/headset/prison
 	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT*0.75)
@@ -62,9 +60,9 @@
 	departmental_flags = DEPARTMENT_BITFLAG_SECURITY
 
 /datum/techweb_node/basic_arms/New()
-	design_ids += list(
-		"permabrig_key",
-		"permabrig_headset",
+	unlocked_designs += list(
+		/datum/design/permabrig_key,
+		/datum/design/permabrig_headset,
 	)
 	return ..()
 

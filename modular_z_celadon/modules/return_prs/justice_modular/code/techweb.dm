@@ -1,7 +1,20 @@
-//Justice (emaged only)
+/datum/techweb_node/justice
+	display_name = "EXOSUIT: Justice"
+	description = "Justice exosuit designs"
+	prerequisite_nodes = list(/datum/techweb_node/syndicate_basic)
+	unlocked_designs = list(
+		/datum/design/justice_chassis,
+		/datum/design/justice_torso,
+		/datum/design/justice_left_arm,
+		/datum/design/justice_right_arm,
+		/datum/design/justice_right_leg,
+		/datum/design/justice_armor,
+	)
+	node_flags = parent_type::node_flags | TECHWEB_NODE_HIDDEN
+	research_costs = list(TECHWEB_POINT_TYPE_GENERIC = TECHWEB_TIER_5_POINTS)
+
 /datum/design/justice_chassis
 	name = "Exosuit Chassis (\"Justice\")"
-	id = "justice_chassis"
 	build_type = MECHFAB
 	build_path = /obj/item/mecha_parts/chassis/justice
 	materials = list(/datum/material/iron=SHEET_MATERIAL_AMOUNT*20)
@@ -12,7 +25,6 @@
 
 /datum/design/justice_torso
 	name = "Exosuit Torso (\"Justice\")"
-	id = "justice_torso"
 	build_type = MECHFAB
 	build_path = /obj/item/mecha_parts/part/justice_torso
 	materials = list(
@@ -26,7 +38,6 @@
 
 /datum/design/justice_left_arm
 	name = "Exosuit Left Arm (\"Justice\")"
-	id = "justice_left_arm"
 	build_type = MECHFAB
 	build_path = /obj/item/mecha_parts/part/justice_left_arm
 	materials = list(
@@ -40,7 +51,6 @@
 
 /datum/design/justice_right_arm
 	name = "Exosuit Right Arm (\"Justice\")"
-	id = "justice_right_arm"
 	build_type = MECHFAB
 	build_path = /obj/item/mecha_parts/part/justice_right_arm
 	materials = list(
@@ -54,7 +64,6 @@
 
 /datum/design/justice_left_leg
 	name = "Exosuit Left Leg (\"Justice\")"
-	id = "justice_left_leg"
 	build_type = MECHFAB
 	build_path = /obj/item/mecha_parts/part/justice_left_leg
 	materials = list(
@@ -68,7 +77,6 @@
 
 /datum/design/justice_right_leg
 	name = "Exosuit Right Leg (\"Justice\")"
-	id = "justice_right_leg"
 	build_type = MECHFAB
 	build_path = /obj/item/mecha_parts/part/justice_right_leg
 	materials = list(
@@ -82,7 +90,6 @@
 
 /datum/design/justice_armor
 	name = "Exosuit Armor (\"Justice\")"
-	id = "justice_armor"
 	build_type = MECHFAB
 	build_path = /obj/item/mecha_parts/part/justice_armor
 	materials = list(
