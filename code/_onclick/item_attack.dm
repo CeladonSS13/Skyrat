@@ -77,7 +77,7 @@
 	// At this point it means the attack was "successful", or at least unhandled, in some way
 	// This can mean nothing happened, this can mean the target took damage, etc.
 
-	// CELADON REMOVAL START
+	// CELADON REMOVAL START - Removing unnecessary tutorials
 	// if(user.client && isitem(target))
 	// 	var/mob/living/living_user = astype(user)
 	// 	if(isnull(user.get_inactive_held_item() && living_user?.num_hands > 1))
