@@ -9803,8 +9803,6 @@
 #include "modular_z_celadon\modules\central_command\code\centcom_rank.dm"
 #include "modular_z_celadon\modules\central_command\code\id_painter.dm"
 #include "modular_z_celadon\modules\central_command\code\shuttle.dm"
-#include "modular_z_celadon\modules\changelog_highlight\changelog.dm"
-#include "modular_z_celadon\modules\changelog_highlight\changelog_highlight.dm"
 #include "modular_z_celadon\modules\chemistry\code\chem_dispencer.dm"
 #include "modular_z_celadon\modules\chemistry\code\reagents.dm"
 #include "modular_z_celadon\modules\communications_console\code\console.dm"

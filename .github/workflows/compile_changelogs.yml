@@ -47,44 +47,13 @@ jobs:
           python tools/ss13_genchangelog.py html/changelogs
 
       - name: Commit
-        id: commit_changes # Celadon ADDITION
         if: steps.value_holder.outputs.ACTIONS_ENABLED
         run: |
           git config --local user.name "1984-ci-event[bot]"
           git config --local user.email "1283078+1984-ci-event[bot]@users.noreply.github.com"
           git pull origin master
           git add html/changelogs
-
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-            echo "commit_made=false" >> $GITHUB_OUTPUT
-          else
-            git commit -m "Automatic changelog compile [ci skip]"
-            echo "commit_made=true" >> $GITHUB_OUTPUT
-          fi
-
-        # Celadon ADDITION START
-      - name: Highlight Changes Celadon
-        id: highlight_changes
-        if: steps.value_holder.outputs.ACTIONS_ENABLED == 'true' && steps.commit_changes.outputs.commit_made == 'true' # Celadon EDIT, original: if: steps.value_holder.outputs.ACTIONS_ENABLED
-        run: |
-          git pull origin master
-          python tools/celadon_changelog_highlight.py
-
-          git add tools/celadon_changelog_highlight_generated.json
-          if git diff --cached --quiet; then
-            echo "No new highlights"
-            echo "highlight_made=false" >> $GITHUB_OUTPUT
-          else
-            echo "highlight_made=true" >> $GITHUB_OUTPUT
-          fi
-
-      - name: Commit Highlighted Changes
-        if: steps.value_holder.outputs.ACTIONS_ENABLED == 'true' && steps.highlight_changes.outputs.highlight_made == 'true'
-        run: |
-          git commit -m "Automatic Changelog Highlight [ci skip]" -a || true
-
-      # Celadon ADDITION END
+          git commit -m "Automatic changelog compile [ci skip]" -a || true
 
       - name: Generate App Token
         id: app-token-generation
