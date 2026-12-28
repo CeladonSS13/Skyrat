@@ -1,5 +1,4 @@
 /datum/sound_effect/law_april // tbh it's better to move that to other file later on
-	key = "law_april"
 	file_paths = list(
 		'modular_z_celadon/modules/april_fools_day/beepsky/sounds/zasranets.ogg',
 		'modular_z_celadon/modules/april_fools_day/beepsky/sounds/asshole.ogg',

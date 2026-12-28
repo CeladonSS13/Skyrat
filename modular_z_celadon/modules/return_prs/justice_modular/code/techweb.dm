@@ -1,7 +1,19 @@
 /datum/techweb_node/justice
-	display_name = "EXOSUIT: Justice"
-	description = "Justice exosuit designs"
-	prerequisite_nodes = list(/datum/techweb_node/syndicate_basic)
+	display_name = "Illegal Combat Exosuits"
+	description = "Some sort of experimental exosuit designs that was once used by an rival company."
+	prerequisite_nodes = list(
+		/datum/techweb_node/syndicate_basic,
+		/datum/techweb_node/mech_light,
+		/datum/techweb_node/mech_heavy,
+		/datum/techweb_node/mech_infiltrator,
+	)
+	required_items_to_unlock = list(
+		/obj/item/stack/telecrystal,
+		/obj/item/stack/telecrystal/five,
+		/obj/item/stack/telecrystal/twenty,
+		/obj/item/melee/baton/security/cattleprod/telecrystalprod,
+		/obj/item/stack/sheet/telepolycrystal,
+	)
 	unlocked_designs = list(
 		/datum/design/justice_chassis,
 		/datum/design/justice_torso,

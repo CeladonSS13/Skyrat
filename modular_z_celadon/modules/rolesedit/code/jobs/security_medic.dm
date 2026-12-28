@@ -53,7 +53,7 @@
 		"Combat Medic",
 	)
 
-	display_order = JOB_DISPLAY_ORDER_SECURITY_MEDIC
+	display_order = JOB_DISPLAY_ORDER_SECURITY_MEDIC_CELADON
 	bounty_types = CIV_JOB_SEC
 	departments_list = list(
 		/datum/job_department/security,

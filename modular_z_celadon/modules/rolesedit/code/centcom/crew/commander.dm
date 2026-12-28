@@ -35,7 +35,6 @@
 	exp_granted_type = EXP_TYPE_CREW
 	//command things
 	banned_quirks = list(HEAD_RESTRICTED_QUIRKS)
-	banned_augments = list(HEAD_RESTRICTED_AUGMENTS)
 	mind_traits = list(HEAD_OF_STAFF_MIND_TRAITS)
 	liver_traits = list(TRAIT_ROYAL_METABOLISM)
 	voice_of_god_power = 1.4

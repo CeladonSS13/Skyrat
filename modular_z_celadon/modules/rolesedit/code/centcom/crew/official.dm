@@ -35,7 +35,6 @@
 	exp_granted_type = EXP_TYPE_CREW
 	//command things
 	banned_quirks = list(HEAD_RESTRICTED_QUIRKS)
-	banned_augments = list(HEAD_RESTRICTED_AUGMENTS)
 	mind_traits = list(HEAD_OF_STAFF_MIND_TRAITS)
 	liver_traits = list(TRAIT_ROYAL_METABOLISM)
 	voice_of_god_power = 1.4
@@ -88,7 +87,7 @@
 	gloves = /obj/item/clothing/gloves/color/black
 	l_hand = /obj/item/clipboard
 	l_pocket = /obj/item/pen
-	r_pocket = /obj/item/modular_computer/pda/heads
+	r_pocket = /obj/item/modular_computer/pda/clear
 	belt = /obj/item/gun/energy/e_gun
 	suit = null
 	uniform =  /obj/item/clothing/under/rank/centcom/official

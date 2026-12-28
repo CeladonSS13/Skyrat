@@ -20,6 +20,7 @@
 #define JOB_BRIDGE_ASSISTANT_CELADON "Bridge Assistant"
 //Security
 #define JOB_SECURITY_MEDIC "Security Medic"
+#define JOB_DISPLAY_ORDER_SECURITY_MEDIC_CELADON 7	//change later when nova delete their define
 #define JOB_SECURITY_OFFICER_SERVICE "Service Security Officer"
 ///ghost roles
 //tarkon
