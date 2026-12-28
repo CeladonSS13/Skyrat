@@ -8,7 +8,7 @@
 
 /datum/techweb_node/justice
 	id = "mecha_justice"
-	prereq_ids = list(TECHWEB_NODE_SYNDICATE_BASIC)
+	prereq_ids = list(TECHWEB_NODE_SYNDICATE_BASIC, TECHWEB_NODE_MECH_LIGHT, TECHWEB_NODE_MECH_HEAVY, TECHWEB_NODE_MECH_INFILTRATOR)
 	design_ids = list(
 		"justice_armor",
 		"justice_chassis",

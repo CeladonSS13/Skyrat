@@ -25,7 +25,7 @@
 	cost = 1
 
 /datum/armament_entry/hecu/explosives/mine
-	item_type = /obj/item/minespawner/explosive
+	item_type = /obj/item/minespawner/ancient_milsim
 	max_purchase = 8
 	cost = 1
 
