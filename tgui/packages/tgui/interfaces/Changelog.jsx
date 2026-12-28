@@ -1,5 +1,4 @@
 import dateformat from 'dateformat';
-import DOMPurify from 'dompurify'; // Celadon ADDITION
 import yaml from 'js-yaml';
 import { Component, Fragment } from 'react';
 import {
@@ -55,8 +54,6 @@ export class Changelog extends Component {
       selectedIndex: 0,
     };
     this.dateChoices = [];
-    this.lookupSet = new Set(); // Celadon ADDITION
-    this.icon_sanitized; // Celadon ADDITION
   }
 
   setData(data) {
@@ -100,7 +97,7 @@ export class Changelog extends Component {
 
   componentDidMount() {
     const {
-      data: { dates = [], our_changelogs, our_icon_html }, // Celadon EDIT, original: data: { dates = [] },
+      data: { dates = [] },
     } = useBackend();
 
     if (dates) {
@@ -110,37 +107,7 @@ export class Changelog extends Component {
       this.setSelectedDate(this.dateChoices[0]);
       this.getData(dates[0]);
     }
-    // Celadon ADDITION START
-    if (our_icon_html) {
-      const sanitizeConfig = {
-        // Allow the img tag and common attributes relevant to the image
-        ALLOWED_TAGS: ['img'],
-        ALLOWED_ATTR: ['src', 'alt', 'class', 'id', 'style', 'title', 'width', 'height'],
-      };
-      const sanitized_html = DOMPurify.sanitize(our_icon_html, sanitizeConfig);
-      this.icon_sanitized = {
-        __html: sanitized_html,
-      };
-    }
-    if (our_changelogs) {
-      this.lookupSet = this.buildLookupSet(our_changelogs);
-    }
-    // Celadon ADDITION END
   }
-
-  // Celadon ADDITION START
-  buildLookupSet(our_changelogs) {
-    const s = new Set();
-    for (const entry of our_changelogs) {
-      const { date, author, changes } = entry;
-      if (!Array.isArray(changes)) continue;
-      for (const changeText of changes) {
-        s.add(`${date}|${author}|${changeText}`);
-      }
-    }
-    return s;
-  }
-  // Celadon ADDITION END
 
   render() {
     const { data, selectedDate, selectedIndex } = this.state;
@@ -217,20 +184,19 @@ export class Changelog extends Component {
 
     const header = (
       <Section>
-        <h1>Skyrat Celadon</h1> {/* Celadon EDIT */}
+        <h1>Nova Sector</h1>
         <p>
           <b>Thanks to: </b>
-          Our upstreams: Nova Sector, /tg/station. {/* Celadon ADDITION */}
           Traditional Games 13, Skyrat Station 13, Baystation 12, /vg/station,
           NTstation, CDK Station devs, FacepunchStation, GoonStation devs, the
           original Space Station 13 developers, Invisty for the title image and
           the countless others who have contributed to the game.
         </p>
         <p>
-          {/* Celadon REMOVAL {'Current project maintainers can be found '} */}
-          {/* Celadon REMOVAL <a href="https://github.com/NovaSector?tab=members">here</a> */}
-          {'Recent GitHub contributors can be found '} {/* Celadon EDIT */}
-          <a href="https://github.com/CeladonSS13/Skyrat/pulse/monthly"> {/* Celadon EDIT */}
+          {'Current project maintainers can be found '}
+          <a href="https://github.com/NovaSector?tab=members">here</a>
+          {', recent GitHub contributors can be found '}
+          <a href="https://github.com/NovaSector/NovaSector/pulse/monthly">
             here
           </a>
           .
@@ -345,11 +311,6 @@ export class Changelog extends Component {
                     <Table>
                       {changes.map((change) => {
                         const changeType = Object.keys(change)[0];
-                        // Celadon ADDITION START
-                        const changeText = change[changeType];
-                        const keyChangelog = `${date}|${name}|${changeText}`;
-                        const isInOurChangelogs = this.icon_sanitized && this.lookupSet.has(keyChangelog);
-                        // Celadon ADDITION END
                         return (
                           <Table.Row key={changeType + change[changeType]}>
                             <Table.Cell
@@ -357,15 +318,7 @@ export class Changelog extends Component {
                                 'Changelog__Cell',
                                 'Changelog__Cell--Icon',
                               ])}
-                              // Celadon ADDITION START
-                              style={
-                                isInOurChangelogs
-                                  ? { minHeight: '16px', padding: '4px', verticalAlign: 'top' }
-                                  : undefined
-                              }
-                              // Celadon ADDITION END
                             >
-                              {/* Celadon REMOVAL START
                               <Icon
                                 color={
                                   icons[changeType]
@@ -378,29 +331,6 @@ export class Changelog extends Component {
                                     : icons.unknown.icon
                                 }
                               />
-                              Celadon REMOVAL END */}
-                              {/* Celadon ADDITION START*/}
-                              <Box bold style={{ display: 'inline-flex', alignItems: 'flex-start' }}>
-                                {isInOurChangelogs && (
-                                  <Box style={{
-                                    display: 'block',
-                                    marginRight: '1em', width: '16px', height: '16px' }}
-                                    dangerouslySetInnerHTML={this.icon_sanitized} />
-                                )}
-                                <Icon
-                                  color={
-                                    icons[changeType]
-                                      ? icons[changeType].color
-                                      : icons['unknown'].color
-                                  }
-                                  name={
-                                    icons[changeType]
-                                      ? icons[changeType].icon
-                                      : icons['unknown'].icon
-                                  }
-                                />
-                              {/* Celadon ADDITION END*/}
-                              </Box>
                             </Table.Cell>
                             <Table.Cell className="Changelog__Cell">
                               {change[changeType]}
