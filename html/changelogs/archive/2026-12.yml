@@ -11,3 +11,8 @@
   Arceniu:
   - server: removed server config - now celadon config file used for overrides and
       custom
+2026-12-28:
+  Arceniu:
+  - balance: justice exosuit now require deconstruction of telecrystal and syndicate
+      tech
+  - balance: HECU armament and blackmesa now have ancient milsim mines intead of dublicate
