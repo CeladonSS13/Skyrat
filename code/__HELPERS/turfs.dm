@@ -334,7 +334,7 @@ Turf and target are separate in case you want to teleport some distance from a t
 	//fix ratios being off due to screen width/height
 	var/x_ratio = sizex/screen_width
 	var/y_ratio = sizey/screen_height
-	// Celadon EDIT START
+	// Celadon EDIT START - removing window (UI) render bugs with incorrect x_ratio or y_ratio
 	if (x_ratio != 0)
 		mousepos_x /= x_ratio
 	if (y_ratio != 0)

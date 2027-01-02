@@ -59,4 +59,3 @@ body:
       placeholder: "https://discord.com/channels/617003227182792704/1448076088541712485/1448076088541712485"
     validations:
       required: false
-

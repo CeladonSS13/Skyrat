@@ -72,6 +72,13 @@
 	if(machine_stat & NOPOWER) // Your screen can't be on if you've got no damn charge
 		return
 
+	// CELADON ADDITION START
+	// we have our tram on our interlink (CentCom_interlink_Celadon.dmm), works like BirdShot tram (2 stations only)
+	// I really dont want to make a messy stuff with modular icons, thats better sol
+	if(findtext("[icon_screen]", "intlceladon"))
+		icon_screen = replacetext("[icon_screen]", "intlceladon", "bird")
+	// CELADON ADDITION END
+
 	// This lets screens ignore lighting and be visible even in the darkest room
 	if(icon_screen)
 		. += mutable_appearance(icon, icon_screen)
